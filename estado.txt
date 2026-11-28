@@ -1,382 +1,392 @@
-== SALUD ==
+== ARBOL ==
+~/Enpresa-O/01_IA_Internas/Infinity
+~/Enpresa-O/01_IA_Internas/Infinity/Infinity
+~/Enpresa-O/01_IA_Internas/Infinity/README.md
+~/Enpresa-O/01_IA_Internas/Infinity/README_ES.md
+~/Enpresa-O/01_IA_Internas/Infinity/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/automation
+~/Enpresa-O/01_IA_Internas/Infinity/automation/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/automation/engine.py
+~/Enpresa-O/01_IA_Internas/Infinity/automation/tasks.json
+~/Enpresa-O/01_IA_Internas/Infinity/backup.sh
+~/Enpresa-O/01_IA_Internas/Infinity/chatbot
+~/Enpresa-O/01_IA_Internas/Infinity/chatbot/agents
+~/Enpresa-O/01_IA_Internas/Infinity/chatbot/api
+~/Enpresa-O/01_IA_Internas/Infinity/config.yaml
+~/Enpresa-O/01_IA_Internas/Infinity/design_overview.md
+~/Enpresa-O/01_IA_Internas/Infinity/encender.sh
+~/Enpresa-O/01_IA_Internas/Infinity/frontend
+~/Enpresa-O/01_IA_Internas/Infinity/frontend/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/frontend/app.py
+~/Enpresa-O/01_IA_Internas/Infinity/frontend/static
+~/Enpresa-O/01_IA_Internas/Infinity/libs
+~/Enpresa-O/01_IA_Internas/Infinity/libs/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/libs/model.py
+~/Enpresa-O/01_IA_Internas/Infinity/libs/orchestrator_router.py
+~/Enpresa-O/01_IA_Internas/Infinity/logs
+~/Enpresa-O/01_IA_Internas/Infinity/logs/api.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/llama_test.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/media.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/memory.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/server.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/studio.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/taller.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/ui.log
+~/Enpresa-O/01_IA_Internas/Infinity/mcp
+~/Enpresa-O/01_IA_Internas/Infinity/mcp/auto_controller.sh
+~/Enpresa-O/01_IA_Internas/Infinity/mcp/mcp_controller.sh
+~/Enpresa-O/01_IA_Internas/Infinity/media
+~/Enpresa-O/01_IA_Internas/Infinity/media/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/media/server.py
+~/Enpresa-O/01_IA_Internas/Infinity/media/server.py.bak
+~/Enpresa-O/01_IA_Internas/Infinity/media/server.py.bak2
+~/Enpresa-O/01_IA_Internas/Infinity/media/server.py.bak3
+~/Enpresa-O/01_IA_Internas/Infinity/media/server.py.bak4
+~/Enpresa-O/01_IA_Internas/Infinity/media/server.py.bak6
+~/Enpresa-O/01_IA_Internas/Infinity/memory
+~/Enpresa-O/01_IA_Internas/Infinity/memory/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/memory/api.py
+~/Enpresa-O/01_IA_Internas/Infinity/memory/memory.db
+~/Enpresa-O/01_IA_Internas/Infinity/memory/memory.py
+~/Enpresa-O/01_IA_Internas/Infinity/mode_switch.sh
+~/Enpresa-O/01_IA_Internas/Infinity/observability
+~/Enpresa-O/01_IA_Internas/Infinity/observability/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/observability/log.py
+~/Enpresa-O/01_IA_Internas/Infinity/outputs
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795777335499.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795777639967.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795777848174.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795777996005.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795828992969.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/gen_img_1795777813922.png
+~/Enpresa-O/01_IA_Internas/Infinity/placeholder_llama_server.py
+~/Enpresa-O/01_IA_Internas/Infinity/requirements.txt
+~/Enpresa-O/01_IA_Internas/Infinity/run_api.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_media.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_memory.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_server.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_studio.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_taller.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_ui.sh
+~/Enpresa-O/01_IA_Internas/Infinity/skills
+~/Enpresa-O/01_IA_Internas/Infinity/skills/agentstack-wrapper
+~/Enpresa-O/01_IA_Internas/Infinity/skills/dse-loop
+~/Enpresa-O/01_IA_Internas/Infinity/skills/gcs-security-assessment
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-basics
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-bucket-architect
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-diagnostic
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-fuse
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-okf
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-okf-bucket
+~/Enpresa-O/01_IA_Internas/Infinity/skills/media-edition
+~/Enpresa-O/01_IA_Internas/Infinity/studio
+~/Enpresa-O/01_IA_Internas/Infinity/studio/api
+~/Enpresa-O/01_IA_Internas/Infinity/studio/server.py
+~/Enpresa-O/01_IA_Internas/Infinity/studio/tools
+~/Enpresa-O/01_IA_Internas/Infinity/taller
+~/Enpresa-O/01_IA_Internas/Infinity/taller/api
+~/Enpresa-O/01_IA_Internas/Infinity/taller/server.py
+~/Enpresa-O/01_IA_Internas/Infinity/taller/tools
+~/Enpresa-O/01_IA_Internas/Infinity/taller/update_weekly.sh
+~/Enpresa-O/01_IA_Internas/Infinity/validate.sh
+~/Enpresa-O/01_IA_Internas/Infinity/vector_store
 
-4445 -> 000
-== RAM/DISCO ==
-               total        used        free      shared  buff/cache   available
-Mem:            3773        2398         250          34        1405        1374
-Swap:           3396        1339        2057
-/dev/block/dm-49 224G  85G  138G  39% /storage/emulated/0/Android/obb
-== PROCESOS ==
-== INFINITY ==
-Infinity
-README.md
-README_ES.md
-__init__.py
-__pycache__
-automation
-backup.sh
-chatbot
-config.yaml
-design_overview.md
-encender.sh
-frontend
-libs
-logs
-mcp
-media
-memory
-mode_switch.sh
-observability
-outputs
-placeholder_llama_server.py
-requirements.txt
-run_api.sh
-run_media.sh
-run_memory.sh
-run_server.sh
-run_studio.sh
-run_taller.sh
-run_ui.sh
-skills
-studio
-taller
-validate.sh
-vector_store
--- mcp:
-auto_controller.sh
-mcp_controller.sh
--- run_server.sh
+== encender.sh ==
 #!/usr/bin/env bash
-# run_server.sh - arranca llama-server nativo de Termux en el puerto 4444
+# encender.sh - atajo para iniciar servicios de Infinity vía MCP
 set -e
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-MODELS_DIR="/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF"
+SERVICE="${1:-all}"
 
-if [[ -z "${LLAMA_MODEL:-}" ]]; then
-  for candidate in \
-    "$MODELS_DIR/Llama-3.2-1B-Instruct-Q4_K_M.gguf" \
-    "$MODELS_DIR/qwen2.5-1.5b-instruct-q4_k_m.gguf" \
-    "$MODELS_DIR/gemma-2-2b-it-Q4_K_M.gguf" \
-    "$MODELS_DIR/gemma-3-270m.Q8_0.gguf"; do
-    if [[ -f "$candidate" ]]; then
-      LLAMA_MODEL="$candidate"
-      break
+if [[ "$SERVICE" == "all" ]]; then
+  "$DIR/mcp/auto_controller.sh"
+else
+  "$DIR/mcp/auto_controller.sh" "$SERVICE"
+fi
+
+== mode_switch.sh ==
+#!/usr/bin/env bash
+# mode_switch.sh - Switch KDF_AI_MODE (offline/online)
+# Usage: ./mode_switch.sh offline|online
+
+if [[ -z "$KDF_AI_MODE" ]]; then
+  echo "KDF_AI_MODE not set. Defaulting to offline."
+  export KDF_AI_MODE=offline
+fi
+
+case "$1" in
+  offline)
+    export KDF_AI_MODE=offline
+    echo "Switched to offline mode."
+    ;;
+  online)
+    export KDF_AI_MODE=online
+    echo "Switched to online mode."
+    ;;
+  *)
+    echo "Usage: $0 [offline|online]"
+    exit 1
+    ;;
+esac
+
+== config.yaml ==
+# Configuration for the local AI cerebrum
+
+mode: offline  # can be 'offline' or 'online'
+
+ports:
+  chatbot: 4444
+  studio: 4443
+  taller: 4442
+
+models_dir: "../models/Modelos_GGUF"
+libs_dir: "libs"
+vector_store_dir: "vector_store"
+
+== mcp/mcp_controller.sh ==
+#!/usr/bin/env bash
+# mcp_controller.sh - controla los servicios de Infinity
+# Uso: ./mcp_controller.sh start|stop <agente>
+set -e
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+BASE_DIR="$(dirname "$SCRIPT_DIR")"
+LOG_DIR="$BASE_DIR/logs"
+mkdir -p "$LOG_DIR"
+
+ACTION="${1:-}"
+AGENT="${2:-}"
+
+case "$ACTION" in
+  start)
+    case "$AGENT" in
+      server)
+        echo "Starting llama-server on port 4444..."
+        nohup "$BASE_DIR/run_server.sh" > "$LOG_DIR/server.log" 2>&1 &
+        ;;
+      api)
+        echo "Starting Infinity API on port 4446..."
+        nohup "$BASE_DIR/run_api.sh" > "$LOG_DIR/api.log" 2>&1 &
+        ;;
+      studio)
+        echo "Starting Studio on port 4443..."
+        nohup "$BASE_DIR/run_studio.sh" > "$LOG_DIR/studio.log" 2>&1 &
+        ;;
+      taller)
+        echo "Starting Taller on port 4442..."
+        nohup "$BASE_DIR/run_taller.sh" > "$LOG_DIR/taller.log" 2>&1 &
+        ;;
+      media)
+        echo "Starting Media server on port 4447..."
+        nohup "$BASE_DIR/run_media.sh" > "$LOG_DIR/media.log" 2>&1 &
+        ;;
+      memory)
+        echo "Starting Memory service on port 4448..."
+        nohup "$BASE_DIR/run_memory.sh" > "$LOG_DIR/memory.log" 2>&1 &
+        ;;
+      ui)
+        echo "Starting UI (frontend) on port 4445..."
+        nohup "$BASE_DIR/run_ui.sh" > "$LOG_DIR/ui.log" 2>&1 &
+        ;;
+      *)
+        echo "Unknown agent: $AGENT"
+        exit 1
+        ;;
+    esac
+    ;;
+  stop)
+    case "$AGENT" in
+      server) pkill -f "llama-server.*4444" || echo "Server not running" ;;
+      api)    pkill -f "Infinity.chatbot.api.app" || echo "API not running" ;;
+      studio) pkill -f "Infinity.studio.server" || echo "Studio not running" ;;
+      taller) pkill -f "Infinity.taller.server" || echo "Taller not running" ;;
+      media)  pkill -f "Infinity.media.server" || echo "Media not running" ;;
+      memory) pkill -f "Infinity.memory.api" || echo "Memory not running" ;;
+      ui)     pkill -f "Infinity.frontend.app" || echo "UI not running" ;;
+      all)
+
+== mcp/auto_controller.sh ==
+#!/usr/bin/env bash
+# auto_controller.sh - verifica y levanta automáticamente todos los servicios de Infinity
+set -e
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+BASE_DIR="$(dirname "$SCRIPT_DIR")"
+
+CORE_SERVICES=(server api studio taller media memory ui)
+
+check_health() {
+  local svc=$1
+  local url
+  case "$svc" in
+    server) url="http://127.0.0.1:4444/health" ;;
+    api)    url="http://127.0.0.1:4446/health" ;;
+    studio) url="http://127.0.0.1:4443/health" ;;
+    taller) url="http://127.0.0.1:4442/health" ;;
+    media)  url="http://127.0.0.1:4447/health" ;;
+    memory) url="http://127.0.0.1:4448/health" ;;
+    ui)     url="http://127.0.0.1:4445/health" ;;
+    *)      echo "Unknown service $svc"; return 1 ;;
+  esac
+  curl -sf --max-time 2 "$url" >/dev/null
+}
+
+start_service() {
+  local svc=$1
+  echo "[auto] Starting $svc..."
+  "$SCRIPT_DIR/mcp_controller.sh" start "$svc"
+}
+
+if [[ -n "${1:-}" ]]; then
+  SERVICES=("$1")
+else
+  SERVICES=("${CORE_SERVICES[@]}")
+fi
+
+for svc in "${SERVICES[@]}"; do
+  if check_health "$svc"; then
+    echo "[auto] $svc already running"
+  else
+    start_service "$svc"
+    ok=0
+    # llama-server puede tardar unos segundos en cargar el modelo GGUF
+    max_wait=10
+    if [[ "$svc" == "server" ]]; then
+      max_wait=20
     fi
-  done
-  if [[ -z "${LLAMA_MODEL:-}" ]]; then
-    LLAMA_MODEL=$(ls "$MODELS_DIR"/*.gguf 2>/dev/null | head -n1 || true)
-  fi
-fi
+    for _ in $(seq 1 "$max_wait"); do
+      sleep 1
+      if check_health "$svc"; then
+        ok=1
+        break
+      fi
+    done
+    if [[ "$ok" -eq 1 ]]; then
+      echo "[auto] $svc started successfully"
+    else
+      echo "[auto] FAILED to start $svc (ver $BASE_DIR/logs/$svc.log)"
+    fi
 
-if [[ -z "${LLAMA_MODEL:-}" ]] || [[ ! -f "$LLAMA_MODEL" ]]; then
-  echo "Error: No se encontró modelo GGUF en $MODELS_DIR"
-  exit 1
-fi
+== README_ES.md ==
+# Infinity Orchestrador (Español)
 
-echo "Iniciando llama-server con modelo: $LLAMA_MODEL en puerto 4444..."
-exec llama-server -m "$LLAMA_MODEL" --host 0.0.0.0 --port 4444 -c 2048 -t 4 "$@"
--- run_ui.sh
-#!/usr/bin/env bash
-# run_ui.sh - lanza la interfaz web de Infinity en el puerto 4445
-set -e
-DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-export PYTHONPATH="$(dirname "$DIR"):${PYTHONPATH:-}"
-exec python -m uvicorn Infinity.frontend.app:app --host 0.0.0.0 --port 4445 "$@"
-== BASHRC/BANNER ==
-/data/data/com.termux/files/home/.bashrc:10:  HISTSIZE=50000
-/data/data/com.termux/files/home/.bashrc:17:  HISTSIZE=50000
-/data/data/com.termux/files/home/.bashrc:68:export OLLAMA_HOST="${OLLAMA_HOST:-0.0.0.0:8888}"
-/data/data/com.termux/files/home/.bashrc:92:  local P8888 P5000 P4250 P8080 P8460 P7860 P5151
-/data/data/com.termux/files/home/.bashrc:93:  P8888=$(_kdf_port_color 8888); P5000=$(_kdf_port_color 5000)
-/data/data/com.termux/files/home/.bashrc:94:  P4250=$(_kdf_port_color 4250); P8080=$(_kdf_port_color 8080)
-/data/data/com.termux/files/home/.bashrc:108:  printf "  ${BOLD}IA NÚCLEO:${NC} OLLAMA(8888): %b ${DIM}|${NC} GGUF(5000): %b ${DIM}|${NC} STUDIO(4250): %b\n" "$P8888" "$P5000" "$P4250"
-/data/data/com.termux/files/home/.bashrc:131:  printf "  ${GOLD}conectar-ia${NC}           ${DIM}─${NC} Levanta Ollama local (:8888)\n"
-/data/data/com.termux/files/home/.bashrc:135:  printf "  ${GOLD}kdf-studio${NC}            ${DIM}─${NC} Gateway IA interno KDF (:4250)\n"
-/data/data/com.termux/files/home/.bashrc:260:off(){ pkill llama-server; pkill cloudflared; echo apagado; }
-/data/data/com.termux/files/home/.kdf_banner.sh:20:  echo -e "  ${BGOLD}IA NÚCLEO:${RST} OLLAMA(8888): ${RED}OFFLINE${RST} ${DARK}|${RST} GGUF(5000): ${RED}OFFLINE${RST} ${DARK}|${RST} STUDIO(4250): $
-/data/data/com.termux/files/home/.kdf_banner.sh:36:  echo -e "  ${CYAN}iniciar-ia / conectar-ia${RST} ${DARK}─${RST} ${SILVER}Inicia servidor y levanta Ollama (:8888)${RST}"
-/data/data/com.termux/files/home/.kdf_banner.sh:39:  echo -e "  ${CYAN}kdf / kdf-studio${RST}         ${DARK}─${RST} ${SILVER}Estado radar y Gateway IA (:4250)${RST}"
-== CLIENTES ==
-/data/data/com.termux/files/home/.gemini/settings.json:10:      "command(head)",
-/data/data/com.termux/files/home/.gemini/settings.json:11:      "command(sed -i 's/host=\"0.0.0.0\"/host=\"192.168.100.16\"/' /data/data/com.termux/files/home/Enpresa-O/servidor_eterno/gemma_server.py
-/data/data/com.termux/files/home/.gemini/settings.json:12:      "command(sed -i 's/\"model\": \".*\"/\"model\": \"gemma-2-2b\"/' /data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json)
-/data/data/com.termux/files/home/.gemini/settings.json:13:      "command(curl -s -X POST http://192.168.100.16:5000/v1/completions -H \"Content-Type: application/json\" -d '{\"prompt\":\"Hola, ¿cómo e
-/data/data/com.termux/files/home/.gemini/settings.json:14:      "command(chmod +x ~/Enpresa-O/servidor_eterno/start_all.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:15:      "command(./start_all.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:16:      "command(ifconfig)",
-/data/data/com.termux/files/home/.gemini/settings.json:17:      "command(mkdir)",
-/data/data/com.termux/files/home/.gemini/settings.json:18:      "command(mv)",
-/data/data/com.termux/files/home/.gemini/settings.json:19:      "command(find ~ -maxdepth 1 -type f -name \"*.zip\" -printf \"%f\\n\")",
-/data/data/com.termux/files/home/.gemini/settings.json:20:      "command(/data/data/com.termux/files/home/mincarpetab/setup_and_deploy.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:21:      "command(ls)",
-/data/data/com.termux/files/home/.gemini/settings.json:22:      "command(grep)",
-/data/data/com.termux/files/home/.gemini/settings.json:23:      "command(find /data/data/com.termux/files/home -maxdepth 2 -iname \"*modem*\" -o -iname \"*vpn*\" -o -iname \"*wireguard*\" -o -iname \"
-/data/data/com.termux/files/home/.gemini/settings.json:24:      "command(cat)",
-/data/data/com.termux/files/home/.gemini/settings.json:25:      "command(ps)",
-/data/data/com.termux/files/home/.gemini/settings.json:26:      "command(which)",
-/data/data/com.termux/files/home/.gemini/settings.json:27:      "command(chmod +x /data/data/com.termux/files/home/.termux/boot/start-server.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:28:      "command(chmod +x /data/data/com.termux/files/home/servidor_eterno/control.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:29:      "command(python3 /data/data/com.termux/files/home/servidor_eterno/kdf_resurrect_engine.py status)",
-/data/data/com.termux/files/home/.gemini/settings.json:30:      "command(bash /data/data/com.termux/files/home/servidor_eterno/control.sh start)",
-/data/data/com.termux/files/home/.gemini/settings.json:31:      "command(tail)",
-/data/data/com.termux/files/home/.gemini/settings.json:32:      "command(python3 -c \"import socket; s = socket.socket(); s.settimeout(1); print('modem 80:', s.connect_ex(('192.168.100.1', 80))); s2 =
-/data/data/com.termux/files/home/.gemini/settings.json:33:      "command(python3 /data/data/com.termux/files/home/servidor_eterno/kdf_resurrect_engine.py)",
-/data/data/com.termux/files/home/.gemini/settings.json:34:      "command(sleep)",
-/data/data/com.termux/files/home/.gemini/settings.json:35:      "command(curl -s http://127.0.0.1:8888/health)",
-/data/data/com.termux/files/home/.gemini/settings.json:36:      "command(curl -s http://127.0.0.1:8888/api/status)",
-/data/data/com.termux/files/home/.gemini/settings.json:37:      "command(python3 -c \"import urllib.request; req = urllib.request.Request('http://127.0.0.1:8888/health'); print(urllib.request.urlopen(
-/data/data/com.termux/files/home/.gemini/settings.json:38:      "command(pgrep)",
-/data/data/com.termux/files/home/.gemini/settings.json:39:      "command(kill -9 11605)",
-/data/data/com.termux/files/home/.gemini/settings.json:40:      "command(python3 -m py_compile /data/data/com.termux/files/home/servidor_eterno/app.py)",
-/data/data/com.termux/files/home/.gemini/settings.json:41:      "command(pkill)",
-/data/data/com.termux/files/home/.gemini/settings.json:42:      "command(curl -s -X POST http://127.0.0.1:8888/v1/chat/completions -H \"Content-Type: application/json\" -H \"Authorization: Bearer kdf-
-/data/data/com.termux/files/home/.gemini/settings.json:43:      "command(touch)",
-/data/data/com.termux/files/home/.gemini/settings.json:44:      "command(ip)",
-/data/data/com.termux/files/home/.gemini/settings.json:45:      "command(find /data/data/com.termux/files/home -name \"kdf_security_guard.py\" -o -name \"kdf_auto_healer.py\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:46:      "command(python3 -m py_compile /data/data/com.termux/files/home/servidor_eterno/kdf_resurrect_engine.py)",
-/data/data/com.termux/files/home/.gemini/settings.json:47:      "command(netstat)",
-/data/data/com.termux/files/home/.gemini/settings.json:48:      "command(/data/data/com.termux/files/usr/bin/pkill)",
-/data/data/com.termux/files/home/.gemini/settings.json:49:      "command(curl -s http://192.168.100.17:8888/api/status)",
-/data/data/com.termux/files/home/.gemini/settings.json:50:      "command(curl -s -H \"Host: localhost:8888\" http://192.168.100.17:8888/api/status)",
-/data/data/com.termux/files/home/.gemini/settings.json:51:      "command(echo)",
-/data/data/com.termux/files/home/.gemini/settings.json:52:      "command(bash /data/data/com.termux/files/home/servidor_eterno/control.sh status)",
-/data/data/com.termux/files/home/.gemini/settings.json:53:      "command(curl -s http://192.168.100.17:8888/health)",
-/data/data/com.termux/files/home/.gemini/settings.json:54:      "command(cp)",
-/data/data/com.termux/files/home/.gemini/settings.json:55:      "command(bash /storage/emulated/0/para-kadafi.sh status)",
-/data/data/com.termux/files/home/.gemini/settings.json:56:      "command(find /data/data/com.termux/files -name agy 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:57:      "command(chmod +x /data/data/com.termux/files/usr/bin/encender)",
-/data/data/com.termux/files/home/.gemini/settings.json:58:      "command(encender)",
-/data/data/com.termux/files/home/.gemini/settings.json:59:      "command(rm /data/data/com.termux/files/home/servidor_eterno/kdf_accounts_pool.json)",
-/data/data/com.termux/files/home/.gemini/settings.json:60:      "command(chmod +x /data/data/com.termux/files/home/servidor_eterno/kdf_autonomous_memory_engine.py /data/data/com.termux/files/home/serv
-/data/data/com.termux/files/home/.gemini/settings.json:61:      "command(chmod +x /data/data/com.termux/files/home/servidor_eterno/kdf_email_dispatcher.py)",
-/data/data/com.termux/files/home/.gemini/settings.json:62:      "command(python3 /data/data/com.termux/files/home/servidor_eterno/kdf_autonomous_memory_engine.py sync)",
-/data/data/com.termux/files/home/.gemini/settings.json:63:      "command(python3 -c \"from PIL import Image, ImageDraw, ImageFont; print('Pillow OK')\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:64:      "command(keytool)",
-/data/data/com.termux/files/home/.gemini/settings.json:65:      "command(python3 - \u003c\u003c'PYEOF')",
-/data/data/com.termux/files/home/.gemini/settings.json:66:      "command(chmod +x /data/data/com.termux/files/home/builds_ai_studio/build_kdf_nexus.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:67:      "command(ss)",
-/data/data/com.termux/files/home/.gemini/settings.json:68:      "command(bash /data/data/com.termux/files/home/builds_ai_studio/build_kdf_nexus.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:69:      "command(find /data/data/com.termux/files/home -name \"kdf-studio*\" -o -name \"setup_kdf_studio.sh\")",
-/data/data/com.termux/files/home/.gemini/settings.json:70:      "command(python3 /data/data/com.termux/files/home/.local/bin/kdf-studio status)",
-/data/data/com.termux/files/home/.gemini/settings.json:71:      "command(find /data/data/com.termux/files/ -name \"llama-server\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:72:      "command(python3 /data/data/com.termux/files/home/.local/bin/kdf-studio start)",
-/data/data/com.termux/files/home/.gemini/settings.json:73:      "command(python3 -c \"import urllib.request; print(urllib.request.urlopen('http://127.0.0.1:8888/health').read().decode())\")",
-/data/data/com.termux/files/home/.gemini/settings.json:74:      "command(python3 -c \"import urllib.request, json; data=json.dumps({'prompt': 'hola'}).encode(); req=urllib.request.Request('http://127.
-/data/data/com.termux/files/home/.gemini/settings.json:75:      "command(termux-open)",
-/data/data/com.termux/files/home/.gemini/settings.json:76:      "command(python3 -c \"import PIL; print('PIL installed')\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:77:      "command(find /data/data/com.termux/files/home/builds_ai_studio/kdf_nexus/res -type f)",
-/data/data/com.termux/files/home/.gemini/settings.json:78:      "command(python3 -c \"import qrcode; print('qrcode available')\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:79:      "command(python3 /data/data/com.termux/files/home/scripts/kdf_hyper_reader.py /data/data/com.termux/files/home/servidor_eterno/app.py \"
-/data/data/com.termux/files/home/.gemini/settings.json:80:      "command(python3 /data/data/com.termux/files/home/scripts/kdf_vpn_network_manager.py)",
-/data/data/com.termux/files/home/.gemini/settings.json:81:      "command(pm)",
-/data/data/com.termux/files/home/.gemini/settings.json:82:      "command(apksigner)",
-/data/data/com.termux/files/home/.gemini/settings.json:83:      "command(aapt)",
-/data/data/com.termux/files/home/.gemini/settings.json:84:      "command(jarsigner)",
-/data/data/com.termux/files/home/.gemini/settings.json:85:      "command(python3 -c \"import urllib.request; print(urllib.request.urlopen('http://192.168.100.17:8888/health', timeout=3).read().decode(
-/data/data/com.termux/files/home/.gemini/settings.json:86:      "command(df)",
-/data/data/com.termux/files/home/.gemini/settings.json:87:      "command(python3 -c \"import llama_cpp; print(llama_cpp.__file__)\" 2\u003e\u00261)",
-/data/data/com.termux/files/home/.gemini/settings.json:88:      "command(find /data/data/com.termux/files/home/llama.cpp -name \"llama-*\" -type f 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:89:      "command(curl -sI -L \"https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf\")",
-/data/data/com.termux/files/home/.gemini/settings.json:90:      "command(curl -L -o /data/data/com.termux/files/home/Enpresa-O/KDF_Models/qwen2.5-1.5b-instruct-q4_k_m.gguf \"https://huggingface.co/Qwe
-/data/data/com.termux/files/home/.gemini/settings.json:91:      "command(curl -s http://127.0.0.1:4250/health)",
-/data/data/com.termux/files/home/.gemini/settings.json:92:      "command(ln)",
-/data/data/com.termux/files/home/.gemini/settings.json:93:      "command(llama-cli)",
-/data/data/com.termux/files/home/.gemini/settings.json:94:      "command(for d in /data/data/com.termux/files/home/Enpresa-O/*; do echo \"=== $d ($(du -sh \"$d\" 2\u003e/dev/null | cut -f1)) ===\"; ls
-/data/data/com.termux/files/home/.gemini/settings.json:95:      "command(du)",
-/data/data/com.termux/files/home/.gemini/settings.json:96:      "command(diff)",
-/data/data/com.termux/files/home/.gemini/settings.json:97:      "command(find /data/data/com.termux/files/home/Enpresa-O/KDF-StressLab/temp_extract /data/data/com.termux/files/home/Enpresa-O/KDF-LuX -
-/data/data/com.termux/files/home/.gemini/settings.json:98:      "command(rm -rf /data/data/com.termux/files/home/Enpresa-O/builds_ai_studio/android-skills /data/data/com.termux/files/home/Enpresa-O/Br
-/data/data/com.termux/files/home/.gemini/settings.json:99:      "command(rm -rf /data/data/com.termux/files/home/Enpresa-O/KDF-LuX/apk/*.apk /data/data/com.termux/files/home/Enpresa-O/KDF-LuX/download
-/data/data/com.termux/files/home/.gemini/settings.json:100:      "command(rm -rf \"/data/data/com.termux/files/home/Enpresa-O/KDF-LuX/kdf-tools (1).zip\" /data/data/com.termux/files/home/Enpresa-O/KDF
-/data/data/com.termux/files/home/.gemini/settings.json:101:      "command(unzip)",
-/data/data/com.termux/files/home/.gemini/settings.json:102:      "command(find /data/data/com.termux/files/home/Enpresa-O/kdf-lux-project/build /data/data/com.termux/files/home/Enpresa-O/kdf-lux-proje
-/data/data/com.termux/files/home/.gemini/settings.json:103:      "command(find /data/data/com.termux/files/home/ANDROID/android-sdk -name \"aapt2\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:104:      "command(python3 - \u003c\u003c'EOF')",
-/data/data/com.termux/files/home/.gemini/settings.json:105:      "command(gradle assembleDebug)",
-/data/data/com.termux/files/home/.gemini/settings.json:106:      "command(chmod +x /data/data/com.termux/files/home/Enpresa-O/KDF-Tools/build_kdf_tools_apk.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:107:      "command(am)",
-/data/data/com.termux/files/home/.gemini/settings.json:108:      "command(aapt2)",
-/data/data/com.termux/files/home/.gemini/settings.json:109:      "command(bash /data/data/com.termux/files/home/Enpresa-O/KDF-Tools/build_kdf_tools_apk.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:110:      "command(sed 's/\\(AIza[A-Za-z0-9_-]\\{6\\}\\)[A-Za-z0-9_-]*/\\1.../g')",
-/data/data/com.termux/files/home/.gemini/settings.json:111:      "command(curl -Ls -o /dev/null -w '%{url_effective}\\n' \"$u\")",
-/data/data/com.termux/files/home/.gemini/settings.json:112:      "command(curl -Ls --max-time 3 -o /dev/null -w '%{url_effective}\\n' \"$u\")",
-/data/data/com.termux/files/home/.gemini/settings.json:113:      "command(find /data/data/com.termux/files/ -name \"jarvis\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:114:      "command(find /data/data/com.termux/files/home /data/data/com.termux/files/usr/tmp -mmin -30 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:115:      "command(curl -sL https://raw.githubusercontent.com/open-jarvis/OpenJarvis/main/README.md)",
-/data/data/com.termux/files/home/.gemini/settings.json:116:      "command(curl -fsSL https://open-jarvis.github.io/OpenJarvis/install.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:117:      "command(git clone)",
-/data/data/com.termux/files/home/.gemini/settings.json:118:      "command(ollama)",
-/data/data/com.termux/files/home/.gemini/settings.json:119:      "command(python3 -m pip list)",
-/data/data/com.termux/files/home/.gemini/settings.json:120:      "command(apt-cache)",
-/data/data/com.termux/files/home/.gemini/settings.json:121:      "command(sed -i 's/default_model = \"qwen3.5:4b\"/default_model = \"qwen2.5:1.5b\"/g; s/default_model = \"qwen3.5:9b\"/default_model = 
-/data/data/com.termux/files/home/.gemini/settings.json:122:      "command(python3 -c \"import phonenumbers; print('installed')\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/settings.json:123:      "command(python3 -c \"import PIL; print('PIL ok')\" 2\u003e\u00261)",
-/data/data/com.termux/files/home/.gemini/settings.json:124:      "command(chmod +x /data/data/com.termux/files/home/KDF-MediaStudio/cli.py /data/data/com.termux/files/home/KDF-MediaStudio/server.py)",
-/data/data/com.termux/files/home/.gemini/settings.json:125:      "command(chmod +x /data/data/com.termux/files/home/KDF-MediaStudio/build_apk.sh)",
-/data/data/com.termux/files/home/.gemini/settings.json:126:      "command(find /data/data/com.termux/files/home/KDF-MediaStudio -maxdepth 3)",
-/data/data/com.termux/files/home/.gemini/settings.json:127:      "command(curl -s http://127.0.0.1:8460/api/status)",
-/data/data/com.termux/files/home/.gemini/settings.json:128:      "command(find /data/data/com.termux/files/home/KDF-MediaStudio -maxdepth 4 -not -path '*/.*')",
-/data/data/com.termux/files/home/.gemini/settings.json:129:      "command(find /data/data/com.termux/files -name \"*media*studio*\" 2\u003e/dev/null)"
-/data/data/com.termux/files/home/.gemini/settings.json:140:    "/data/data/com.termux/files/home/servidor_eterno",
-/data/data/com.termux/files/home/.gemini/settings.json:142:    "/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno"
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:10:      "command(head)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:11:      "command(sed -i 's/host=\"0.0.0.0\"/host=\"192.168.100.17\"/' /data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:12:      "command(sed -i 's/\"model\": \".*\"/\"model\": \"gemma-2-2b\"/' /data/data/com.termux/files/home/.gemini/antigravity-cl
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:13:      "command(curl -s -X POST http://192.168.100.17:5000/v1/completions -H \"Content-Type: application/json\" -d '{\"prompt\"
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:14:      "command(chmod +x ~/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/start_all.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:15:      "command(./start_all.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:16:      "command(ifconfig)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:17:      "command(mkdir)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:18:      "command(mv)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:19:      "command(find ~ -maxdepth 1 -type f -name \"*.zip\" -printf \"%f\\n\")",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:20:      "command(/data/data/com.termux/files/home/mincarpetab/setup_and_deploy.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:21:      "command(ls)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:22:      "command(grep)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:23:      "command(find /data/data/com.termux/files/home -maxdepth 2 -iname \"*modem*\" -o -iname \"*vpn*\" -o -iname \"*wireguard
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:24:      "command(cat)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:25:      "command(ps)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:26:      "command(which)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:27:      "command(chmod +x /data/data/com.termux/files/home/.termux/boot/start-server.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:28:      "command(chmod +x /data/data/com.termux/files/home/servidor_eterno/control.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:29:      "command(python3 /data/data/com.termux/files/home/servidor_eterno/kdf_resurrect_engine.py status)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:30:      "command(bash /data/data/com.termux/files/home/servidor_eterno/control.sh start)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:31:      "command(tail)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:32:      "command(python3 -c \"import socket; s = socket.socket(); s.settimeout(1); print('modem 80:', s.connect_ex(('192.168.100
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:33:      "command(python3 /data/data/com.termux/files/home/servidor_eterno/kdf_resurrect_engine.py)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:34:      "command(sleep)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:35:      "command(curl -s http://127.0.0.1:8888/health)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:36:      "command(curl -s http://127.0.0.1:8888/api/status)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:37:      "command(python3 -c \"import urllib.request; req = urllib.request.Request('http://127.0.0.1:8888/health'); print(urllib.
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:38:      "command(pgrep)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:39:      "command(kill -9 11605)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:40:      "command(python3 -m py_compile /data/data/com.termux/files/home/servidor_eterno/app.py)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:41:      "command(pkill)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:42:      "command(curl -s -X POST http://127.0.0.1:8888/v1/chat/completions -H \"Content-Type: application/json\" -H \"Authorizat
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:43:      "command(touch)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:44:      "command(ip)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:45:      "command(find /data/data/com.termux/files/home -name \"kdf_security_guard.py\" -o -name \"kdf_auto_healer.py\" 2\u003e/d
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:46:      "command(python3 -m py_compile /data/data/com.termux/files/home/servidor_eterno/kdf_resurrect_engine.py)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:47:      "command(netstat)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:48:      "command(/data/data/com.termux/files/usr/bin/pkill)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:49:      "command(curl -s http://192.168.100.17:8888/api/status)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:50:      "command(curl -s -H \"Host: localhost:8888\" http://192.168.100.17:8888/api/status)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:51:      "command(echo)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:52:      "command(bash /data/data/com.termux/files/home/servidor_eterno/control.sh status)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:53:      "command(curl -s http://192.168.100.17:8888/health)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:54:      "command(cp)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:55:      "command(bash /storage/emulated/0/para-kadafi.sh status)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:56:      "command(find /data/data/com.termux/files -name agy 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:57:      "command(chmod +x /data/data/com.termux/files/usr/bin/encender)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:58:      "command(encender)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:59:      "command(rm /data/data/com.termux/files/home/servidor_eterno/kdf_accounts_pool.json)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:60:      "command(chmod +x /data/data/com.termux/files/home/servidor_eterno/kdf_autonomous_memory_engine.py /data/data/com.termux
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:61:      "command(chmod +x /data/data/com.termux/files/home/servidor_eterno/kdf_email_dispatcher.py)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:62:      "command(python3 /data/data/com.termux/files/home/servidor_eterno/kdf_autonomous_memory_engine.py sync)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:63:      "command(python3 -c \"from PIL import Image, ImageDraw, ImageFont; print('Pillow OK')\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:64:      "command(keytool)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:65:      "command(python3 - \u003c\u003c'PYEOF')",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:66:      "command(chmod +x /data/data/com.termux/files/home/builds_ai_studio/build_kdf_nexus.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:67:      "command(ss)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:68:      "command(bash /data/data/com.termux/files/home/builds_ai_studio/build_kdf_nexus.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:69:      "command(find /data/data/com.termux/files/home -name \"kdf-studio*\" -o -name \"setup_kdf_studio.sh\")",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:70:      "command(python3 /data/data/com.termux/files/home/.local/bin/kdf-studio status)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:71:      "command(find /data/data/com.termux/files/ -name \"llama-server\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:72:      "command(python3 /data/data/com.termux/files/home/.local/bin/kdf-studio start)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:73:      "command(python3 -c \"import urllib.request; print(urllib.request.urlopen('http://127.0.0.1:8888/health').read().decode(
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:74:      "command(python3 -c \"import urllib.request, json; data=json.dumps({'prompt': 'hola'}).encode(); req=urllib.request.Requ
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:75:      "command(termux-open)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:76:      "command(python3 -c \"import PIL; print('PIL installed')\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:77:      "command(find /data/data/com.termux/files/home/builds_ai_studio/kdf_nexus/res -type f)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:78:      "command(python3 -c \"import qrcode; print('qrcode available')\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:79:      "command(python3 /data/data/com.termux/files/home/scripts/kdf_hyper_reader.py /data/data/com.termux/files/home/servidor_
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:80:      "command(python3 /data/data/com.termux/files/home/scripts/kdf_vpn_network_manager.py)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:81:      "command(pm)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:82:      "command(apksigner)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:83:      "command(aapt)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:84:      "command(jarsigner)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:85:      "command(python3 -c \"import urllib.request; print(urllib.request.urlopen('http://192.168.100.17:8888/health', timeout=3
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:86:      "command(df)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:87:      "command(python3 -c \"import llama_cpp; print(llama_cpp.__file__)\" 2\u003e\u00261)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:88:      "command(find /data/data/com.termux/files/home/llama.cpp -name \"llama-*\" -type f 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:89:      "command(curl -sI -L \"https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:90:      "command(curl -L -o /data/data/com.termux/files/home/Enpresa-O/KDF_Models/qwen2.5-1.5b-instruct-q4_k_m.gguf \"https://hu
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:91:      "command(curl -s http://127.0.0.1:4250/health)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:92:      "command(ln)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:93:      "command(llama-cli)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:94:      "command(for d in /data/data/com.termux/files/home/Enpresa-O/*; do echo \"=== $d ($(du -sh \"$d\" 2\u003e/dev/null | cut
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:95:      "command(du)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:96:      "command(diff)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:97:      "command(find /data/data/com.termux/files/home/Enpresa-O/KDF-StressLab/temp_extract /data/data/com.termux/files/home/Enp
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:98:      "command(rm -rf /data/data/com.termux/files/home/Enpresa-O/builds_ai_studio/android-skills /data/data/com.termux/files/h
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:99:      "command(rm -rf /data/data/com.termux/files/home/Enpresa-O/KDF-LuX/apk/*.apk /data/data/com.termux/files/home/Enpresa-O/
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:100:      "command(rm -rf \"/data/data/com.termux/files/home/Enpresa-O/KDF-LuX/kdf-tools (1).zip\" /data/data/com.termux/files/ho
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:101:      "command(unzip)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:102:      "command(find /data/data/com.termux/files/home/Enpresa-O/kdf-lux-project/build /data/data/com.termux/files/home/Enpresa
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:103:      "command(find /data/data/com.termux/files/home/ANDROID/android-sdk -name \"aapt2\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:104:      "command(python3 - \u003c\u003c'EOF')",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:105:      "command(gradle assembleDebug)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:106:      "command(chmod +x /data/data/com.termux/files/home/Enpresa-O/KDF-Tools/build_kdf_tools_apk.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:107:      "command(am)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:108:      "command(aapt2)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:109:      "command(bash /data/data/com.termux/files/home/Enpresa-O/KDF-Tools/build_kdf_tools_apk.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:110:      "command(sed 's/\\(AIza[A-Za-z0-9_-]\\{6\\}\\)[A-Za-z0-9_-]*/\\1.../g')",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:111:      "command(curl -Ls -o /dev/null -w '%{url_effective}\\n' \"$u\")",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:112:      "command(curl -Ls --max-time 3 -o /dev/null -w '%{url_effective}\\n' \"$u\")",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:113:      "command(find /data/data/com.termux/files/ -name \"jarvis\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:114:      "command(find /data/data/com.termux/files/home /data/data/com.termux/files/usr/tmp -mmin -30 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:115:      "command(curl -sL https://raw.githubusercontent.com/open-jarvis/OpenJarvis/main/README.md)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:116:      "command(curl -fsSL https://open-jarvis.github.io/OpenJarvis/install.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:117:      "command(git clone)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:118:      "command(ollama)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:119:      "command(python3 -m pip list)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:120:      "command(apt-cache)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:121:      "command(sed -i 's/default_model = \"qwen3.5:4b\"/default_model = \"qwen2.5:1.5b\"/g; s/default_model = \"qwen3.5:9b\"/
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:122:      "command(python3 -c \"import phonenumbers; print('installed')\" 2\u003e/dev/null)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:123:      "command(python3 -c \"import PIL; print('PIL ok')\" 2\u003e\u00261)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:124:      "command(chmod +x /data/data/com.termux/files/home/KDF-MediaStudio/cli.py /data/data/com.termux/files/home/KDF-MediaStu
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:125:      "command(chmod +x /data/data/com.termux/files/home/KDF-MediaStudio/build_apk.sh)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:126:      "command(find /data/data/com.termux/files/home/KDF-MediaStudio -maxdepth 3)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:127:      "command(curl -s http://127.0.0.1:8460/api/status)",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:128:      "command(find /data/data/com.termux/files/home/KDF-MediaStudio -maxdepth 4 -not -path '*/.*')",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:129:      "command(find /data/data/com.termux/files -name \"*media*studio*\" 2\u003e/dev/null)"
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:140:    "/data/data/com.termux/files/home/servidor_eterno",
-/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json:142:    "/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno",
-== APKs ==
-240261926 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/Complementos_Termux/Facebook-v582.0.0.50.54-patches-v0.13.0.apk
-206477589 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/Playbook-LuX.apk
-206477589 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/13_Playbook_LuX.apk
-145793977 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/01_KDF_Studio.apk
-112362171 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/10_MicroG_RE.apk
-85904253 /data/data/com.termux/files/home/downloads/com.canva.editor_2.377.0.apk
-85642109 /data/data/com.termux/files/home/downloads/output.apk
-69827975 /data/data/com.termux/files/home/downloads/com.weshop.ai_2.6.0_original.apk
-51215494 /data/data/com.termux/files/home/downloads/updater.apk
-45248086 /data/data/com.termux/files/home/downloads/Afterglow__Al_Video_Maker.apk
-32930486 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/Complementos_Termux/com.termux.styling_32.apk
-29331933 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/03_KDF_Studio_IA.apk
-26838610 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/07_Studio_LuX.apk
-25905633 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/downloaded_camera/KDF-Camera-APK/KDF-Camera.apk
-25905633 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/downloaded_camera/KDF-Camera-APK/14_KDF_Camera.apk
-25905633 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/KDF-Camera.apk
-25905633 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/14_KDF_Camera.apk
-24160396 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/06_NovaOverlay_IA.apk
-23547538 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/12_Launcher_KDF.apk
-22942659 /data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/APKs_Compiladas/04_Aegis_CyberAI.apk
-== CARPETAS ==
-/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas:
-.backup
-Infinity
-KDF-MediaStudio
-KDF_AI_Studio_Suite
-local_ai
-models
-orchestrator
+## Visión general
+Infinity es el orquestador para la suite KDF AI. Integra:
+- **Servidor llama‑cpp** (puerto 4444) – sirve un modelo GGUF desde la carpeta `models/Modelos_GGUF`.
+- **Servicio FastAPI de inferencia** (puerto 8080) con los endpoints `/chat`, `/embed` y `/rag/query`.
+- **Studio** (puerto 4443) – herramientas para crear aplicaciones Android (Kotlin, Java, CLI de Antigravity, Gemini, Copilot, Claude‑code, etc.).
+- **Media** (puerto 4447) – generación y edición de imágenes y videos mediante modelos de difusión.
+- **MCP controller** (`mcp_controller.sh`) para iniciar/detener cada componente.
+- **Modo de operación** (`mode_switch.sh`) que permite los estados `offline` y `online`.
+- **Backup** (`backup.sh`) que guarda copia incremental de todo el proyecto.
 
-/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema:
-Herramientas_Termux
-Sistema_Enpresa_O
-scripts
-servidor_eterno
-utilidades_servidor
-== _para_borrar ==
-53
+## Prerrequisitos
+- Entorno Termux (Android) con `bash`, `python‑3.12+`.
+- Instalar dependencias Python:
+  ```bash
+  pip install -r requirements.txt
+  ```
+- Colocar los modelos GGUF en `models/Modelos_GGUF/` (ejemplo: `Llama-3.2-1B-Instruct-Q4_K_M.gguf`).
+
+## Variables de entorno
+- `LLAMA_MODEL` – ruta al modelo GGUF que se cargará. Si no se define, se utiliza el primer modelo encontrado en la carpeta de modelos.
+- `KDF_AI_MODE` – `offline` o `online` (por defecto `offline`). Afecta a qué herramientas remotas están habilitadas.
+
+## Uso rápido
+```bash
+# Dar permisos de ejecución (una sola vez)
+chmod +x Infinity/*.sh
+
+# Encender todos los servicios
+./Infinity/encender.sh          # o simplemente: ./encender.sh
+
+# Encender un servicio concreto, por ejemplo sólo Media
+./Infinity/encender.sh media
+```
+
+### Cambiar modo
+```bash
+./Infinity/mode_switch.sh offline   # modo offline
+./Infinity/mode_switch.sh online    # modo online
+```
+
+### Realizar backup
+```bash
+./Infinity/backup.sh
+```
+
+## Detalle de los servicios
+| Servicio | Puerto | Script de arranque | Descripción |
+|----------|--------|--------------------|-------------|
+| **Chatbot (llama‑cpp)** | 4444 | `run_server.sh` | Servidor de modelo GGUF que expone la API de chat y embeddings. |
+| **FastAPI inference** | 8080 | `mcp/mcp_controller.sh start api` | Endpoints `/chat`, `/embed`, `/rag/query`. |
+| **Studio** | 4443 | `run_studio.sh` | Herramientas para generar aplicaciones Android, Kotlin/Java y CLIs. |
+| **Media** | 4447 | `run_media.sh` | Generación y edición de imágenes y videos ( aún como placeholder ). |
+
+## Observabilidad y salud
+Cada API expone `/health` que devuelve JSON con el estado y el modo actual (`offline`/`online`).
+
+## Actualizar modelos
+Coloque nuevos archivos GGUF en `models/Modelos_GGUF/`. En el próximo arranque del servidor, si `LLAMA_MODEL` no está definido, se seleccionará automáticamente el primer modelo encontrado.
+
+== design_overview.md ==
+# Infinity Orchestrator – Full Design Overview
+
+## High‑level Architecture
+```
+Infinity/                     # Root orchestrator (cerebro)
+├─ libs/                     # Core Python library (model loading, inference, embeddings)
+│   └─ __init__.py
+│   └─ model.py              # llama‑cpp wrapper, selects $LLAMA_MODEL from models/
+│   └─ embed.py
+│   └─ rag.py                # thin RAG wrapper that uses the vector store
+│   └─ utils.py
+├─ vector_store/              # Simple FAISS‑based store (can be swapped for Milvus, Qdrant…)
+│   └─ __init__.py
+│   └─ store.py
+├─ observability/            # Logging & health‑check utilities
+│   └─ __init__.py
+│   └─ log.py
+│   └─ health.py
+├─ memory/                    # SQLite memoisation of recent chats / context
+│   └─ __init__.py
+│   └─ memory.py
+├─ automation/               # Tiny cron‑like scheduler (uses Termux `schedule` tool)
+│   └─ __init__.py
+│   └─ scheduler.py
+├─ media/                    # **Image & Video server** (ffmpeg + AI tools)
+│   ├─ __init__.py
+│   ├─ server.py            # FastAPI app exposing /generate‑image, /edit‑image, /generate‑video, /edit‑video
+│   └─ tools/               # wrappers around ffmpeg, img2img, video‑2‑video models
+├─ studio/                   # **Android‑App studio**
+│   ├─ __init__.py
+│   ├─ tools/               # kotlin, java, antigravity‑cli, gemini‑cli, copilot‑cli, claude‑code, etc.
+│   └─ server.py            # FastAPI exposing /create‑android‑app, /build‑apk, /run‑cli
+├─ taller/                   # **Repair & flashing toolbox**
+│   ├─ __init__.py
+├─ chatbot/                  # Existing chatbot (llama‑cpp) – unchanged
+│   ├─ api/app.py           # /chat, /embed, /rag/query (already present)
+│   └─ agents/*.py
+├─ mcp/                      # Multi‑Component‑Processor controller
+│   └─ mcp_controller.sh    # start/stop any component (server, api, studio, taller, media)
+├─ run_server.sh             # launches llama‑cpp on $LLAMA_MODEL (port 4444)
+├─ run_studio.sh             # launches Studio FastAPI (port 4443)
+├─ run_taller.sh             # launches Taller FastAPI (port 4442)
+├─ run_media.sh              # launches Media server (port 4447 – you can change)
+├─ mode_switch.sh            # toggles KDF_AI_MODE=offline|online (affects which tools are enabled)
+├─ backup.sh                 # timestamped incremental backup of the whole Infinity tree
+├─ requirements.txt          # python deps (fastapi, uvicorn, llama‑cpp‑python, faiss‑cpu, ffmpeg‑python, etc.)
+└─ README.md                # usage instructions (already created)
+```
+
+- **Port mapping**
+  - Chatbot (llama‑cpp) – **4444**
+  - Studio – **4443**
+  - Taller – **4442**
+  - Media (image/video) – **4447** (you can expose it on any port you prefer)
+- **Environment variables**
+  - `LLAMA_MODEL` – path to the GGUF model; defaults to the first file in `models/Modelos_GGUF/`
+  - `KDF_AI_MODE` – `offline` (local only) or `online` (allows remote API calls, firmware downloads, etc.)
+- **MCP controller** can start/stop each component independently:
+  ```bash
+  ./mcp/mcp_controller.sh start api      # FastAPI chatbot
