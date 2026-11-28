@@ -1,0 +1,493 @@
+== SCRIPTS ==
+/data/data/com.termux/files/home/.bashrc -> 5000 8888 servidor_eterno 4250 8080 llama-server cloudflared
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.2.0/tests/data/cpt/planes.toml -> 5000
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.2.0/tests/data/cpt/set1.16.toml -> 4444
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.2.0/tests/data/cpt/set1.32.toml -> 4444
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.2.0/tests/data/cpt/set1.8.toml -> 4444
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.2.0/tests/data/cpt/set1.small16.toml -> 4444
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lock_api-0.4.14/.cargo_vcs_info.json -> 4444
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot-0.12.5/.cargo_vcs_info.json -> 4444
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.9.12/.cargo_vcs_info.json -> 4444
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pep508_rs-0.9.2/.cargo_vcs_info.json -> 8081
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.5.8/tests/setters_tests.json -> 8080
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.5.8/tests/urltestdata.json -> 8080
+/data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xz2-0.1.7/.cargo_vcs_info.json -> 8080
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/1382b226-49ee-4c24-9df6-e7699bbdd9dc/.system_generated/messages/7de2da7b-d0c4-44d1-89d2-febd73f1dc02.json -> 5000
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/2208834d-b013-4391-8c98-655660c1af69/.system_generated/messages/044a28f4-65ad-4b8a-b0d0-5cb5a7c68bf0.json -> 5000
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/2208834d-b013-4391-8c98-655660c1af69/.system_generated/messages/4dade30b-dea9-44b4-a16e-e887c366c548.json -> 5000
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/2208834d-b013-4391-8c98-655660c1af69/.system_generated/messages/56042c71-4dfc-4fa8-bac4-de8c4da54a73.json -> 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/2208834d-b013-4391-8c98-655660c1af69/.system_generated/messages/5b3b2c48-2df2-4448-b17c-390abb1619d4.json -> 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/2208834d-b013-4391-8c98-655660c1af69/.system_generated/messages/5c222c8e-0492-4548-bfc4-7d396922b623.json -> llama-server 4444 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/2208834d-b013-4391-8c98-655660c1af69/.system_generated/messages/8329533a-3fd5-4ee9-a8a2-79223141dc73.json -> 4250
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/2208834d-b013-4391-8c98-655660c1af69/.system_generated/messages/a3a1cf5f-b97b-47d7-88dd-53ea6957490e.json -> 5000
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/3a5c8a18-b23e-477c-af2b-384e0119102b/.system_generated/messages/2f3f7567-2344-4558-9f2b-0c469c200b44.json -> 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/3a5c8a18-b23e-477c-af2b-384e0119102b/.system_generated/messages/61503ac2-4a52-4c95-a148-e6bd61420c96.json -> 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/3a5c8a18-b23e-477c-af2b-384e0119102b/.system_generated/messages/ed122acf-7822-439d-85ca-6ee6208c0624.json -> 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/3a5c8a18-b23e-477c-af2b-384e0119102b/.system_generated/messages/f8beef38-6ceb-4b8a-a1f2-1ebfeba5620f.json -> 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/8918378c-fd2a-471b-a91b-18701fa6ba1e/.system_generated/messages/39149e61-311a-4145-96e4-b359b80026e7.json -> 5000
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/8918378c-fd2a-471b-a91b-18701fa6ba1e/.system_generated/messages/ecd5bec1-8593-47cb-97a4-d50002c8a7de.json -> 5000
+/data/data/com.termux/files/home/.gemini/antigravity-cli/brain/8918378c-fd2a-471b-a91b-18701fa6ba1e/.system_generated/messages/read.json -> 5000
+/data/data/com.termux/files/home/.gemini/antigravity-cli/builtin/plugins/swarm/sidecars/swarm_board/app.js -> 5000
+/data/data/com.termux/files/home/.gemini/antigravity-cli/cache/conversation_metadata.json -> servidor_eterno 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/cache/last_conversations.json -> servidor_eterno
+/data/data/com.termux/files/home/.gemini/antigravity-cli/cache/marketplaces/antigravity-plugins-partners/marketplace.json -> 8888 4445
+/data/data/com.termux/files/home/.gemini/antigravity-cli/settings.json -> servidor_eterno 5000 8888 llama-server 4250
+/data/data/com.termux/files/home/.gemini/settings.json -> servidor_eterno 5000 8888 llama-server 4250
+/data/data/com.termux/files/home/.kdf-studio/vault/kdf_immortal_vault/app.py -> 8888
+/data/data/com.termux/files/home/.kdf-studio/vault/kdf_immortal_vault/kdf_accounts_pool.json -> 4250
+/data/data/com.termux/files/home/.kdf-studio/vault/kdf_immortal_vault/kdf_resurrect_engine.py -> servidor_eterno 8888 4250
+/data/data/com.termux/files/home/.kdf-studio/vault/kdf_immortal_vault/reconnect_vpn.sh -> cloudflared 8888 servidor_eterno
+/data/data/com.termux/files/home/.kdf_banner.sh -> 8888 5000 4250 8080
+/data/data/com.termux/files/home/01_IA_Interna/infinity/inf-conexion.sh -> 4250 4251 4444 4445 5000 8080 8081 8888 servidor_eterno cloudflared llama-server
+/data/data/com.termux/files/home/01_IA_Interna/infinity/inf.py -> 4444 llama-server
+/data/data/com.termux/files/home/01_IA_Interna/infinity/start.sh -> llama-server 4444
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/api_specific_resources/api_permission_mappings/api_permission_mappings_api14.py -> 5000
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/api_specific_resources/api_permission_mappings/api_permission_mappings_api15.py -> 5000
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/api_specific_resources/api_permission_mappings/api_permission_mappings_api16.py -> 5000
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/api_specific_resources/api_permission_mappings/api_permission_mappings_api17.py -> 5000
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/api_specific_resources/api_permission_mappings/api_permission_mappings_api18.py -> 5000
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/api_specific_resources/api_permission_mappings/api_permission_mappings_api19.py -> 5000
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/api_specific_resources/api_permission_mappings/api_permission_mappings_api22.py -> 5000
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/resources/public.py -> 4251 4250 4444 4445
+/data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/decompiler/dad/decompile.py -> 5000
+/data/data/com.termux/files/home/Claude-BugHunter/cbh/cli.py -> 8080
+/data/data/com.termux/files/home/Claude-BugHunter/docs/verification/phase2g-lab/app.py -> 5000
+/data/data/com.termux/files/home/Claude-BugHunter/docs/verification/phase2h-lab/origin/app.py -> 5000
+/data/data/com.termux/files/home/Claude-BugHunter/docs/verification/phase3-playwright/harness.py -> 5000
+/data/data/com.termux/files/home/Claude-BugHunter/engine/scope.py -> 8080
+/data/data/com.termux/files/home/Claude-BugHunter/eval/ps_labs.json -> 8080
+/data/data/com.termux/files/home/Claude-BugHunter/eval/run_eval_ps_auto.py -> 5000
+/data/data/com.termux/files/home/Claude-BugHunter/mcp/hackerone/server.py -> 5000
+/data/data/com.termux/files/home/Claude-BugHunter/skills/offensive-osint/scripts/dashboard.py -> 5000
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/automation/engine.py -> 4444 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/chatbot/agents/agent_inference.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/chatbot/agents/agent_rag.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/chatbot/api/app.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/frontend/app.py -> 4444 llama-server 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/frontend/static/script.js -> 5000
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/libs/orchestrator_router.py -> llama-server
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/mcp/auto_controller.sh -> 4444 4445 llama-server
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/mcp/mcp_controller.sh -> llama-server 4444 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/run_server.sh -> llama-server 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/run_ui.sh -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/studio/server.py -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_014402/taller/server.py -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/automation/engine.py -> 4444 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/chatbot/agents/agent_inference.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/chatbot/agents/agent_rag.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/chatbot/api/app.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/frontend/app.py -> 4444 llama-server 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/frontend/static/script.js -> 5000
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/libs/orchestrator_router.py -> llama-server
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/mcp/auto_controller.sh -> 4444 4445 llama-server
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/mcp/mcp_controller.sh -> llama-server 4444 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/media/server.py -> llama-server 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/run_server.sh -> llama-server 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/run_ui.sh -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/studio/server.py -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/.backup/Infinity_20261127_015103/taller/server.py -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/automation/engine.py -> 4444 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/chatbot/agents/agent_inference.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/chatbot/agents/agent_rag.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/chatbot/api/app.py -> 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/frontend/app.py -> 4444 llama-server 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/frontend/static/script.js -> 5000
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/libs/orchestrator_router.py -> llama-server
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/mcp/auto_controller.sh -> 4444 4445 llama-server
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/mcp/mcp_controller.sh -> llama-server 4444 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/media/server.py -> llama-server 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/run_server.sh -> llama-server 4444
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/run_ui.sh -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/studio/server.py -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/taller/server.py -> 4445
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/KDF-MediaStudio/kdf_super_expert_vision_v7.json -> 4250
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/KDF-MediaStudio/kdf_super_expert_vision_v8.json -> 4250 8888
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/KDF_AI_Studio_Suite/kdf_code_engine/main.py -> 8888
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/KDF_AI_Studio_Suite/kdf_vision_studio/main.py -> 8888
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/KDF_AI_Studio_Suite/kdf_voice_assistant/main.py -> 8888
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Ecosystem/KDF-Script/kdf_auto_healer.py -> 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-MediaStudio/build_apk.sh -> 8888 4250 servidor_eterno 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-MediaStudio/engine/media_engine.py -> servidor_eterno 8888
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Nexus-Fusion-AIStudio/metadata.json -> 8888 4250
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-StressLab/harness_cli/encargate_core/telemetry_hunter.py -> 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/mergeDebugResources.json -> 4251 4445 8080 5000 8888 4444 4250 8081
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-az.json -> 4445 8888
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-be.json -> 4250
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-bs.json -> 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-es.json -> 8888
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-et.json -> 4445
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-fa.json -> 8080
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-fr-rCA.json -> 4445
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-ja.json -> 8080
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-lo.json -> 4251
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-ml.json -> 4444
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-mr.json -> 8888
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-my.json -> 4444
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-nb.json -> 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-pl.json -> 4445 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-ru.json -> 4251
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-sl.json -> 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-ta.json -> 8081
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-th.json -> 4445
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-vi.json -> 4251 4444
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values-zh-rTW.json -> 4250
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/app/build/intermediates/merged_res_blame_folder/debug/mergeDebugResources/out/multi-v2/values.json -> 8081
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Studio-Tools/build_kdf_studio_tools_apk.sh -> 8888 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-Tools/build_kdf_tools_apk.sh -> 8888
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF_Unpacked/app/src/main/assets/lux_bridge.sh -> 4250
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/Super-LuX-AO-Fusion/build_super_lux_ao_apk.sh -> 8888 4250 5000
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/Super-LuX-AO-Fusion/metadata.json -> 8888 4250
+/data/data/com.termux/files/home/Enpresa-O/03_Proyectos_y_Codigo_Apps/build_kdf_studio_apk.sh -> 8888 4250 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/Herramientas_Termux/TOOLSINSTALLERv3/TUANB4DUT.sh -> 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/Sistema_Enpresa_O/servidor_eterno/.venv/lib/python3.14/site-packages/pip/_vendor/idna/idnadata.py -> 5000 8080
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/Sistema_Enpresa_O/servidor_eterno/.venv/lib/python3.14/site-packages/pip/_vendor/packaging/_manylinux.py -> 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/Sistema_Enpresa_O/servidor_eterno/.venv/lib/python3.14/site-packages/pip/_vendor/rich/_cell_widths.py -> 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/Sistema_Enpresa_O/servidor_eterno/.venv/lib/python3.14/site-packages/pip/_vendor/rich/logging.py -> 8080
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/Sistema_Enpresa_O/servidor_eterno/.venv/lib/python3.14/site-packages/pip/_vendor/urllib3/exceptions.py -> 8080
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/Sistema_Enpresa_O/servidor_eterno/__init__.py -> servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/auditar_capas_interfaz.sh -> 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/blindaje_red_total.sh -> 8080
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/build_kdf_browser_apk.sh -> 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/build_kdf_camera_apk.sh -> 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/chat_local.py -> 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/configurar_permisos.sh -> 5000 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/control.sh -> 5000 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/generar_reporte_memoria.sh -> 5000 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/guardian.sh -> 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/iniciar_gemma.sh -> 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/instalar_ecosistema_completo.sh -> 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_protocol_engine.py -> 5000 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_server_5000.sh -> 5000 llama-server servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_studio_cli.sh -> 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_vpn_network_manager.py -> servidor_eterno 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/para-kadafi.sh -> servidor_eterno 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/reconnect_vpn.sh -> cloudflared 8888 servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/respaldar_configuraciones.sh -> servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/security_functions.sh -> 8888 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/setup_kdf_studio.sh -> 4250 4251 llama-server
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/scripts/startup_sequence.sh -> 8888 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/app.py -> 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/conectar-ia.py -> 5000 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/control.sh -> 5000 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/gemma_server.py -> 4250 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/guardian.sh -> 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/iniciar_gemma.sh -> 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_accounts_pool.json -> 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_agent_relay.py -> 4250 servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_agy_fallback.py -> 8888 4250 5000 8080 4445
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_autonomous_memory_engine.py -> servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_cluster_nodes.json -> 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_orchestrator_core.py -> 8888 4250 servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_resurrect_engine.py -> servidor_eterno 8888 4250
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_self_development_engine.py -> servidor_eterno 8888 8080 5000
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_server_5000.sh -> 5000 llama-server servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/kdf_vector_rag.py -> servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/media_engine.py -> servidor_eterno 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/reconnect_vpn.sh -> cloudflared 8888 servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/settings.json -> 8080
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/start_all.sh -> 5000 8888
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/servidor_eterno/static/three.min.js -> 4251 8081 4444
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/utilidades_servidor/02_Utilidades_Sistema/network_diagnostic.sh -> 5000 8080
+/data/data/com.termux/files/home/Enpresa-O/04_Ordenador_y_Sistema/utilidades_servidor/03_Configuraciones/server_profiles.json -> 5000
+/data/data/com.termux/files/home/Enpresa-O/05_Boveda_y_Documentacion/.kdf_backup/app.py -> 8888
+/data/data/com.termux/files/home/Enpresa-O/05_Boveda_y_Documentacion/.kdf_backup/kdf_accounts_pool.json -> 4250
+/data/data/com.termux/files/home/Enpresa-O/05_Boveda_y_Documentacion/.kdf_backup/kdf_resurrect_engine.py -> servidor_eterno 8888 4250
+/data/data/com.termux/files/home/Enpresa-O/05_Boveda_y_Documentacion/.kdf_backup/reconnect_vpn.sh -> cloudflared 8888 servidor_eterno
+/data/data/com.termux/files/home/Enpresa-O/android/KDF-STUDIO/03_Ordenador_y_Servidor/config_vault/autonomous_agent_policies.json -> 5000
+/data/data/com.termux/files/home/Enpresa-O/android/KDF-STUDIO/03_Ordenador_y_Servidor/config_vault/update_lock.json -> 4250 5000
+/data/data/com.termux/files/home/Enpresa-O/config/kdf_cluster_nodes.json -> 8888
+/data/data/com.termux/files/home/Enpresa-O/static/three.min.js -> 4251 8081 4444
+/data/data/com.termux/files/home/antigravity-vox/config/autonomous_agent_policies.json -> 5000
+/data/data/com.termux/files/home/antigravity-vox/core/orchestrator.py -> 5000 4251 llama-server
+/data/data/com.termux/files/home/antigravity-vox/tests/test_finops.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/ai/model_garden/client.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/ai/models/client.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/app/runtimes/ruby.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/compute/firewalls_utils.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/compute/regions/utils.py -> 4445
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/database_migration/migration_jobs.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/dataplex/util.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/edgeml/operations.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/ml_engine/operations.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/network_connectivity/networkconnectivity_api.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/api_lib/tasks/app_deploy_migration_util.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/appengine/tools/appengine_rpc_httplib2.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/calliope/arg_parsers.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/ai/docker/utils.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/code/cloud/cloud_files.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/code/local.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/code/local_files.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/compute/iap_tunnel.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/compute/instance_templates/flags.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/compute/tpus/execution_groups/util.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/compute/tpus/flags.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/dataproc/batches/batch_submitter.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/dataproc/clusters.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/functions/local/flags.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/functions/local/util.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/run/config_changes.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/run/flags.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/run/proxy.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/run/sync/ssh_util.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/spanner/flags.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/command_lib/storage/anywhere_caches_util.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/core/credentials/flow.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/core/properties/sections/emulator.py -> 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/core/properties/validators.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/core/requests.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/aiplatform/v1/aiplatform_v1_messages.py -> 8080 8888 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/aiplatform/v1beta1/aiplatform_v1beta1_messages.py -> 8080 8888 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/apihub/v1/apihub_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/artifactscanguard/v1alpha/artifactscanguard_v1alpha_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/batch/v1/batch_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/batch/v1alpha/batch_v1alpha_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudbilling/v1/cloudbilling_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudidentity/v1/cloudidentity_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudidentity/v1beta1/cloudidentity_v1beta1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudscheduler/v1/cloudscheduler_v1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudscheduler/v1alpha1/cloudscheduler_v1alpha1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudscheduler/v1beta1/cloudscheduler_v1beta1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudtasks/v2/cloudtasks_v2_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudtasks/v2beta2/cloudtasks_v2beta2_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/cloudtasks/v2beta3/cloudtasks_v2beta3_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/compute/alpha/compute_alpha_messages.py -> 5000 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/compute/beta/compute_beta_messages.py -> 5000 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/compute/preview/compute_preview_messages.py -> 5000 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/compute/v1/compute_v1_messages.py -> 5000 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/container/v1/container_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/container/v1alpha1/container_v1alpha1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/container/v1beta1/container_v1beta1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/developerknowledge/v1/developerknowledge_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/developerknowledge/v1alpha/developerknowledge_v1alpha_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/eventarc/v1/eventarc_v1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/firebaserules/v1/firebaserules_v1_messages.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/gkehub/v1/gkehub_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/gkehub/v1alpha/gkehub_v1alpha_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/gkehub/v1beta/gkehub_v1beta_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/ml/v1/ml_v1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/networksecurity/v1/networksecurity_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/networksecurity/v1alpha1/networksecurity_v1alpha1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/networksecurity/v1beta1/networksecurity_v1beta1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/networkservices/v1/networkservices_v1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/networkservices/v1alpha1/networkservices_v1alpha1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/networkservices/v1beta1/networkservices_v1beta1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/oracledatabase/v1/oracledatabase_v1_messages.py -> 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/oracledatabase/v1alpha/oracledatabase_v1alpha_messages.py -> 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/policysimulator/v1/policysimulator_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/policysimulator/v1alpha/policysimulator_v1alpha_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/policysimulator/v1beta/policysimulator_v1beta_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/policytroubleshooter/v3alpha/policytroubleshooter_v3alpha_messages.py -> 4444
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/policytroubleshooter/v3beta/policytroubleshooter_v3beta_messages.py -> 4444
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/remotebuildexecution/v1alpha/remotebuildexecution_v1alpha_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/run/v1/run_v1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/secretmanager/v1/secretmanager_v1_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/secretmanager/v1beta2/secretmanager_v1beta2_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/servicedirectory/v1/servicedirectory_v1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/servicedirectory/v1beta1/servicedirectory_v1beta1_messages.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/serviceusage/v2/serviceusage_v2_messages.py -> 8080 8081 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/toolresults/v1beta3/toolresults_v1beta3_client.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/toolresults/v1beta3/toolresults_v1beta3_messages.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/gapic_clients/aiplatform_v1/types/vertex_rag_data.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/googlecloudsdk/generated_clients/gapic_clients/aiplatform_v1beta1/types/vertex_rag_data.py -> 8080 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/__init__.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/apigee/archives/deploy.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/compute/firewall_rules/create.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/compute/forwarding_rules/create.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/compute/operations/list.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/compute/os_config/patch_jobs/execute.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/config/set.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/dataproc/batches/wait.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/dataproc/sessions/create/spark.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/emulators/datastore/start.py -> 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/emulators/firestore/start.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/functions/local/deploy.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/meta/daemon.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/meta/generate_help_docs.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/network_connectivity/hubs/query_status.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/policy_intelligence/troubleshoot_policy/iam.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/run/instances/dev/sync.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/run/instances/proxy.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/run/services/proxy.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/surface/transfer/agents/install.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/antlr3/dfa.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/botocore/data/s3/2006-03-01/service-2.json -> 4444
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/botocore/docs/bcdoc/restdoc.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/chardet/big5freq.py -> 4250 4251
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/chardet/euctwfreq.py -> 4444 4445 4250 4251 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/chardet/gb2312freq.py -> 4251 4445
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/containerregistry/client/v2/append_.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/docker/api/image.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/docker/api/swarm.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/docker/models/swarm.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/google/auth/pluggable.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/google/cloud/appengine_v1alpha/proto/version_pb2.py -> 4250
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/google_auth_oauthlib/flow.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/google_auth_oauthlib/interactive.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/httplib2/python2/httplib2/iri2uri.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/httplib2/python2/httplib2/socks.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/httplib2/python3/httplib2/iri2uri.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/httplib2/python3/httplib2/socks.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/idna/idnadata.py -> 5000 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/lark/parsers/earley_forest.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/lark/tree.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/oauth2client/tools.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/oauthlib/oauth1/rfc5849/signature.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/packaging/_manylinux.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/portpicker/__init__.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/prompt_toolkit/shortcuts.py -> 4444
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/prompt_toolkit/styles/defaults.py -> 8888 5000 4444
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/autumn.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/borland.py -> 8080 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/emacs.py -> 4444
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/friendly_grayscale.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/fruity.py -> 8888 4444
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/lovelace.py -> 8888 4444
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/pastie.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/perldoc.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/trac.py -> 8080 8888
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/pygments/styles/zenburn.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/socks/__init__.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/urllib3/exceptions.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/lib/third_party/websocket/_abnf.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/google/auth/pluggable.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/httplib2/python2/iri2uri.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/httplib2/python2/socks.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/httplib2/python3/iri2uri.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/httplib2/python3/socks.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/idna/idnadata.py -> 5000 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/oauth2client_4_0/tools.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/socks/__init__.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bq/third_party/urllib3/exceptions.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/_pydecimal.py -> 4250 8888
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/multiprocessing/resource_tracker.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/ntpath.py -> 8081
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/site-packages/packaging/_manylinux.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/site-packages/pip/_vendor/idna/idnadata.py -> 5000 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/site-packages/pip/_vendor/packaging/_manylinux.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/site-packages/pip/_vendor/rich/_cell_widths.py -> 4250
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/site-packages/pip/_vendor/rich/logging.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/site-packages/pip/_vendor/urllib3/exceptions.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/socket.py -> 8081
+/data/data/com.termux/files/home/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/subprocess.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/tests/test_boto_util.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/tests/test_gcs_json_api.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/tests/test_tracker_file.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/tests/test_util.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/tests/util.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/fps/test_verify_signature.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/integration/dynamodb2/test_layer1.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/integration/ec2/elb/test_connection.py -> 8081 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/mturk/selenium_support.py -> 4444
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/auth/test_sigv4.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/ec2/elb/test_listener.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/ec2/test_securitygroup.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/ec2/test_snapshot.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/emr/test_connection.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/glacier/test_utils.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/test_connection.py -> 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/utils/test_utils.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/vpc/test_vpc.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/boto/tests/unit/vpc/test_vpc_peering_connection.py -> 8888
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/gslib/vendored/oauth2client/oauth2client/tools.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/apitools/apitools/base/py/credentials_lib_test.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/apitools/apitools/base/py/testing/mock_test.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/apitools/apitools/gen/testdata/compute/compute_2025-01-01-preview.json -> 5000 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/apitools/samples/storage_sample/downloads_test.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/chardet/chardet/big5freq.py -> 4250 4251
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/chardet/chardet/euctwfreq.py -> 4444 4445 4250 4251 8080 8081
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/chardet/chardet/gb2312freq.py -> 4251 4445
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/google-auth-library-python/google/auth/pluggable.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/google-auth-library-python/tests/test_pluggable.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/httplib2/python2/httplib2/iri2uri.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/httplib2/python2/httplib2/socks.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/httplib2/python3/httplib2/iri2uri.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/httplib2/python3/httplib2/socks.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/idna/idna/idnadata.py -> 5000 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/idna/tests/test_idna_uts46.py -> 4250 4251 4444 4445 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/pyparsing/examples/eval_arith.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/pyparsing/examples/readJson.py -> 8081 4444 4251 4250 5000 4445
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/pyparsing/examples/roman_numerals.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/pyparsing/examples/verilog_parse.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/pyparsing/tests/test_unit.py -> 5000 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/requests/tests/test_requests.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/requests/tests/test_utils.py -> 5000
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/urllib3/src/urllib3/exceptions.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/urllib3/test/test_poolmanager.py -> 8081 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/urllib3/test/test_proxymanager.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/urllib3/test/test_util.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/urllib3/test/with_dummyserver/test_connection.py -> 8080
+/data/data/com.termux/files/home/google-cloud-sdk/platform/gsutil/third_party/urllib3/test/with_dummyserver/test_proxy_poolmanager.py -> 8080
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/cbh/cli.py -> 8080
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/docs/verification/phase2g-lab/app.py -> 5000
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/docs/verification/phase2h-lab/origin/app.py -> 5000
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/docs/verification/phase3-playwright/harness.py -> 5000
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/engine/scope.py -> 8080
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/eval/ps_labs.json -> 8080
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/eval/run_eval_ps_auto.py -> 5000
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/mcp/hackerone/server.py -> 5000
+/data/data/com.termux/files/home/herramientas_externas/Claude-BugHunter/skills/offensive-osint/scripts/dashboard.py -> 5000
+/data/data/com.termux/files/home/scripts_instalacion/clean_red_ls.py -> 8080 8888
+/data/data/com.termux/files/home/scripts_instalacion/install_agy_py.py -> servidor_eterno 8080 5000
+/data/data/com.termux/files/home/scripts_instalacion/install_argon_gemini4.py -> 8888
+/data/data/com.termux/files/home/scripts_instalacion/install_gemini_cli.py -> 8888
+/data/data/com.termux/files/home/scripts_instalacion/install_neon_gemini4.py -> 8888
+/data/data/com.termux/files/home/scripts_instalacion/merge_gemini_settings.py -> servidor_eterno 5000 8888 llama-server 4250
+/data/data/com.termux/files/home/scripts_instalacion/merge_settings.py -> servidor_eterno 5000 8888 llama-server 4250
+/data/data/com.termux/files/home/scripts_instalacion/setup_banner.py -> 8080 8888
+/data/data/com.termux/files/home/settings.json -> 8080
+== ESCUCHANDO ==
+== PROCESOS ==
+20150 pts/27   00:00:00 /data/data/com.termux/files/usr/bin/python3
+20164 pts/27   00:00:00 ollama
+20195 pts/27   00:00:01 python3
+20200 pts/27   00:00:00 python3
+20210 pts/27   00:00:21 /data/data/com.termux/files/usr/bin/llama-server
+== ATAJOS ==
+73:_kdf_port_color() {
+89:kdf-banner() {
+184:alias c='clear'
+185:alias ll='eza -la --icons 2>/dev/null || ls -la --color=auto'
+186:alias ls='eza --icons 2>/dev/null || ls --color=auto'
+187:alias grep='grep --color=auto'
+188:alias update='pkg update && pkg upgrade -y'
+189:alias install='pkg install -y'
+190:alias inicio='kdf-banner'
+193:alias iniciar-ia='~/Enpresa-O/scripts/iniciar_ia.sh'
+194:alias conectar-ia='~/Enpresa-O/scripts/conectar_ia.sh'
+197:alias kdf='~/Enpresa-O/scripts/kdf_status.sh'
+198:alias ogot='kdf-studio ogot'
+199:alias IA-LuX='kdf-studio ia-lux'
+200:alias kadafi='bash "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/para-kadafi.sh"'
+203:alias encender='/data/data/com.termux/files/usr/bin/encender'
+204:alias off='/data/data/com.termux/files/usr/bin/kdf-off'
+205:alias servidor='"$HOME/servidor_eterno/control.sh"'
+209:alias kdf-lock='python3 "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_lock_manager.py" --check'
+210:alias kdf-engine='python3 "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_lock_manager.py" --heal'
+211:alias kdf-info='python3 "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_lock_manager.py" --info'
+212:alias kdf-seguridad='bash "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/auditar_capas_interfaz.sh"'
+214:alias stress='python3 "$HOME/Enpresa-O/03_Proyectos_y_Codigo_Apps/KDF-StressLab/harness_cli/kdf_stress_runner.py"'
+215:alias installer='kdf-installer'
+217:alias decir='kdf-speak'
+218:alias escuchar='kdf-listen'
+219:alias dictar='"$HOME/.local/bin/dictar"'
+220:alias oir='"$HOME/.local/bin/oir"'
+221:alias grabar='"$HOME/.local/bin/grabar"'
+222:alias parar='"$HOME/.local/bin/grabar" stop'
+223:alias audios='"$HOME/.local/bin/grabar" list'
+224:alias aviso='kdf-notify-done'
+258:Infinity(){ ~/01_IA_Interna/infinity/start.sh && python ~/01_IA_Interna/infinity/inf.py; }
+259:off(){ pkill llama-server; pkill cloudflared; echo apagado; }
+261:alias inf-conexion='bash ~/01_IA_Interna/infinity/inf-conexion.sh'
+== MODELOS ==
+102 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/KDF-MediaStudio/Flux-Prompt-Enhance.Q4_K_M.gguf
+103769856 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/mmproj-SmolVLM-256M-Instruct-Q8_0.gguf
+131624960 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/multilingual-e5-small-q8_0.gguf
+132438304 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/paraphrase-multilingual-MiniLM-L12-118M-v2-Q8_0.gguf
+146631872 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/Flux-Prompt-Enhance.Q4_K_M.gguf
+175054528 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/SmolVLM-256M-Instruct-Q8_0.gguf
+402776064 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/gemma-3-270m.Q8_0.gguf
+807694464 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/Llama-3.2-1B-Instruct-Q4_K_M.gguf
+1117320736 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/qwen2.5-1.5b-instruct-q4_k_m.gguf
+1117320768 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf
+1708582752 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/IA-LuX.gguf
+1708582752 /data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/models/Modelos_GGUF/gemma-2-2b-it-Q4_K_M.gguf
