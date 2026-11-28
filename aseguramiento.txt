@@ -1,0 +1,4 @@
+== 0.0.0.0 que quedan en Infinity ==
+/data/data/com.termux/files/home/Enpresa-O/01_IA_Internas/Infinity/frontend/app.py:88:                "0.0.0.0",
+== permisos Gemini que quedan ==
+120
