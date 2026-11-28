@@ -1,5 +1,5 @@
-== SCRIPTS ==
-/data/data/com.termux/files/home/.bashrc -> 5000 8888 servidor_eterno 4250 8080 llama-server cloudflared
+== SCRIPTS CON PUERTOS/SERVIDORES ==
+/data/data/com.termux/files/home/.bashrc -> 5000 8888 4250 8080 llama-server cloudflared
 /data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.2.0/tests/data/cpt/planes.toml -> 5000
 /data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.2.0/tests/data/cpt/set1.16.toml -> 4444
 /data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.2.0/tests/data/cpt/set1.32.toml -> 4444
@@ -38,7 +38,6 @@
 /data/data/com.termux/files/home/.kdf-studio/vault/kdf_immortal_vault/kdf_resurrect_engine.py -> servidor_eterno 8888 4250
 /data/data/com.termux/files/home/.kdf-studio/vault/kdf_immortal_vault/reconnect_vpn.sh -> cloudflared 8888 servidor_eterno
 /data/data/com.termux/files/home/.kdf_banner.sh -> 8888 5000 4250 8080
-/data/data/com.termux/files/home/01_IA_Interna/infinity/inf-conexion.sh -> 4250 4251 4444 4445 5000 8080 8081 8888 servidor_eterno cloudflared llama-server
 /data/data/com.termux/files/home/01_IA_Interna/infinity/inf.py -> 4444 llama-server
 /data/data/com.termux/files/home/01_IA_Interna/infinity/start.sh -> llama-server 4444
 /data/data/com.termux/files/home/AndroBugs_Framework/tools/modified/androguard/core/api_specific_resources/api_permission_mappings/api_permission_mappings_api14.py -> 5000
@@ -437,11 +436,11 @@
 /data/data/com.termux/files/home/settings.json -> 8080
 == ESCUCHANDO ==
 == PROCESOS ==
-20150 pts/27   00:00:00 /data/data/com.termux/files/usr/bin/python3
-20164 pts/27   00:00:00 ollama
-20195 pts/27   00:00:01 python3
-20200 pts/27   00:00:00 python3
-20210 pts/27   00:00:21 /data/data/com.termux/files/usr/bin/llama-server
+21610 ?        00:00:01 /data/data/com.termux/files/usr/bin/python3
+21624 ?        00:00:00 ollama
+21671 ?        00:00:01 python3
+21678 ?        00:00:00 python3
+21712 ?        00:00:18 /data/data/com.termux/files/usr/bin/llama-server
 == ATAJOS ==
 73:_kdf_port_color() {
 89:kdf-banner() {
@@ -460,7 +459,6 @@
 200:alias kadafi='bash "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/para-kadafi.sh"'
 203:alias encender='/data/data/com.termux/files/usr/bin/encender'
 204:alias off='/data/data/com.termux/files/usr/bin/kdf-off'
-205:alias servidor='"$HOME/servidor_eterno/control.sh"'
 209:alias kdf-lock='python3 "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_lock_manager.py" --check'
 210:alias kdf-engine='python3 "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_lock_manager.py" --heal'
 211:alias kdf-info='python3 "$HOME/Enpresa-O/04_Ordenador_y_Sistema/scripts/kdf_lock_manager.py" --info'
