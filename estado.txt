@@ -1,9 +1,376 @@
-== 0.0.0.0 que quedan ==
-~/Enpresa-O/01_IA_Internas/Infinity/frontend/app.py:88:                "0.0.0.0",
-== permisos Gemini que quedan ==
-120
-== carpeta puente ==
-.git
-.gitignore
-estado.txt
-inventario.txt
+== ARBOL ==
+~/Enpresa-O/01_IA_Internas/Infinity
+~/Enpresa-O/01_IA_Internas/Infinity/Infinity
+~/Enpresa-O/01_IA_Internas/Infinity/README.md
+~/Enpresa-O/01_IA_Internas/Infinity/README_ES.md
+~/Enpresa-O/01_IA_Internas/Infinity/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/automation
+~/Enpresa-O/01_IA_Internas/Infinity/automation/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/automation/engine.py
+~/Enpresa-O/01_IA_Internas/Infinity/automation/tasks.json
+~/Enpresa-O/01_IA_Internas/Infinity/backup.sh
+~/Enpresa-O/01_IA_Internas/Infinity/chatbot
+~/Enpresa-O/01_IA_Internas/Infinity/chatbot/agents
+~/Enpresa-O/01_IA_Internas/Infinity/chatbot/api
+~/Enpresa-O/01_IA_Internas/Infinity/chatbot/terminal.py
+~/Enpresa-O/01_IA_Internas/Infinity/config.yaml
+~/Enpresa-O/01_IA_Internas/Infinity/design_overview.md
+~/Enpresa-O/01_IA_Internas/Infinity/encender.sh
+~/Enpresa-O/01_IA_Internas/Infinity/frontend
+~/Enpresa-O/01_IA_Internas/Infinity/frontend/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/frontend/app.py
+~/Enpresa-O/01_IA_Internas/Infinity/frontend/static
+~/Enpresa-O/01_IA_Internas/Infinity/libs
+~/Enpresa-O/01_IA_Internas/Infinity/libs/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/libs/model.py
+~/Enpresa-O/01_IA_Internas/Infinity/libs/orchestrator_router.py
+~/Enpresa-O/01_IA_Internas/Infinity/logs
+~/Enpresa-O/01_IA_Internas/Infinity/logs/api.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/llama_test.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/media.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/memory.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/server.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/studio.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/taller.log
+~/Enpresa-O/01_IA_Internas/Infinity/logs/ui.log
+~/Enpresa-O/01_IA_Internas/Infinity/mcp
+~/Enpresa-O/01_IA_Internas/Infinity/mcp/auto_controller.sh
+~/Enpresa-O/01_IA_Internas/Infinity/mcp/mcp_controller.sh
+~/Enpresa-O/01_IA_Internas/Infinity/media
+~/Enpresa-O/01_IA_Internas/Infinity/media/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/media/server.py
+~/Enpresa-O/01_IA_Internas/Infinity/memory
+~/Enpresa-O/01_IA_Internas/Infinity/memory/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/memory/api.py
+~/Enpresa-O/01_IA_Internas/Infinity/memory/memory.db
+~/Enpresa-O/01_IA_Internas/Infinity/memory/memory.py
+~/Enpresa-O/01_IA_Internas/Infinity/mode_switch.sh
+~/Enpresa-O/01_IA_Internas/Infinity/observability
+~/Enpresa-O/01_IA_Internas/Infinity/observability/__init__.py
+~/Enpresa-O/01_IA_Internas/Infinity/observability/log.py
+~/Enpresa-O/01_IA_Internas/Infinity/outputs
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795777335499.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795777639967.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795777848174.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795777996005.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/edit_img_1795828992969.png
+~/Enpresa-O/01_IA_Internas/Infinity/outputs/gen_img_1795777813922.png
+~/Enpresa-O/01_IA_Internas/Infinity/placeholder_llama_server.py
+~/Enpresa-O/01_IA_Internas/Infinity/requirements.txt
+~/Enpresa-O/01_IA_Internas/Infinity/run_api.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_media.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_memory.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_server.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_studio.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_taller.sh
+~/Enpresa-O/01_IA_Internas/Infinity/run_ui.sh
+~/Enpresa-O/01_IA_Internas/Infinity/skills
+~/Enpresa-O/01_IA_Internas/Infinity/skills/agentstack-wrapper
+~/Enpresa-O/01_IA_Internas/Infinity/skills/dse-loop
+~/Enpresa-O/01_IA_Internas/Infinity/skills/gcs-security-assessment
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-basics
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-bucket-architect
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-diagnostic
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-fuse
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-okf
+~/Enpresa-O/01_IA_Internas/Infinity/skills/google-cloud-storage-okf-bucket
+~/Enpresa-O/01_IA_Internas/Infinity/skills/media-edition
+~/Enpresa-O/01_IA_Internas/Infinity/studio
+~/Enpresa-O/01_IA_Internas/Infinity/studio/api
+~/Enpresa-O/01_IA_Internas/Infinity/studio/server.py
+~/Enpresa-O/01_IA_Internas/Infinity/studio/tools
+~/Enpresa-O/01_IA_Internas/Infinity/taller
+~/Enpresa-O/01_IA_Internas/Infinity/taller/api
+~/Enpresa-O/01_IA_Internas/Infinity/taller/server.py
+~/Enpresa-O/01_IA_Internas/Infinity/taller/tools
+~/Enpresa-O/01_IA_Internas/Infinity/taller/update_weekly.sh
+~/Enpresa-O/01_IA_Internas/Infinity/validate.sh
+~/Enpresa-O/01_IA_Internas/Infinity/vector_store
+
+== encender.sh ==
+#!/usr/bin/env bash
+# encender.sh - atajo para iniciar servicios de Infinity vía MCP
+set -e
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SERVICE="${1:-all}"
+
+if [[ "$SERVICE" == "all" ]]; then
+  "$DIR/mcp/auto_controller.sh"
+else
+  "$DIR/mcp/auto_controller.sh" "$SERVICE"
+fi
+
+== mode_switch.sh ==
+#!/usr/bin/env bash
+# mode_switch.sh - cambia y GUARDA el modo (offline/online) en config.yaml
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+case "$1" in
+  offline|online)
+    chmod u+w "$DIR/config.yaml"
+    printf '%s\n' "$(sed "s/^mode:.*/mode: $1  # offline u online/" "$DIR/config.yaml")" > "$DIR/config.yaml"
+    chmod a-w "$DIR/config.yaml"
+    echo "Modo: $1 (guardado)";;
+  *) echo "Uso: $0 offline|online"; exit 1;;
+esac
+
+== config.yaml ==
+# Configuration for the local AI cerebrum
+
+mode: offline  # can be 'offline' or 'online'
+
+ports:
+  chatbot: 4444
+  studio: 4443
+  taller: 4442
+
+models_dir: "../models/Modelos_GGUF"
+libs_dir: "libs"
+vector_store_dir: "vector_store"
+
+== mcp/mcp_controller.sh ==
+#!/usr/bin/env bash
+# mcp_controller.sh - controla los servicios de Infinity
+# Uso: ./mcp_controller.sh start|stop <agente>
+set -e
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+BASE_DIR="$(dirname "$SCRIPT_DIR")"
+LOG_DIR="$BASE_DIR/logs"
+mkdir -p "$LOG_DIR"
+
+ACTION="${1:-}"
+AGENT="${2:-}"
+
+case "$ACTION" in
+  start)
+    case "$AGENT" in
+      server)
+        echo "Starting llama-server on port 4444..."
+        nohup "$BASE_DIR/run_server.sh" > "$LOG_DIR/server.log" 2>&1 &
+        ;;
+      api)
+        echo "Starting Infinity API on port 4446..."
+        nohup "$BASE_DIR/run_api.sh" > "$LOG_DIR/api.log" 2>&1 &
+        ;;
+      studio)
+        echo "Starting Studio on port 4443..."
+        nohup "$BASE_DIR/run_studio.sh" > "$LOG_DIR/studio.log" 2>&1 &
+        ;;
+      taller)
+        echo "Starting Taller on port 4442..."
+        nohup "$BASE_DIR/run_taller.sh" > "$LOG_DIR/taller.log" 2>&1 &
+        ;;
+      media)
+        echo "Starting Media server on port 4447..."
+        nohup "$BASE_DIR/run_media.sh" > "$LOG_DIR/media.log" 2>&1 &
+        ;;
+      memory)
+        echo "Starting Memory service on port 4448..."
+        nohup "$BASE_DIR/run_memory.sh" > "$LOG_DIR/memory.log" 2>&1 &
+        ;;
+      ui)
+        echo "Starting UI (frontend) on port 4445..."
+        nohup "$BASE_DIR/run_ui.sh" > "$LOG_DIR/ui.log" 2>&1 &
+        ;;
+      *)
+        echo "Unknown agent: $AGENT"
+        exit 1
+        ;;
+    esac
+    ;;
+  stop)
+    case "$AGENT" in
+      server) pkill -f "llama-server.*4444" || echo "Server not running" ;;
+      api)    pkill -f "Infinity.chatbot.api.app" || echo "API not running" ;;
+      studio) pkill -f "Infinity.studio.server" || echo "Studio not running" ;;
+      taller) pkill -f "Infinity.taller.server" || echo "Taller not running" ;;
+      media)  pkill -f "Infinity.media.server" || echo "Media not running" ;;
+      memory) pkill -f "Infinity.memory.api" || echo "Memory not running" ;;
+      ui)     pkill -f "Infinity.frontend.app" || echo "UI not running" ;;
+      all)
+
+== mcp/auto_controller.sh ==
+#!/usr/bin/env bash
+# auto_controller.sh - verifica y levanta automáticamente todos los servicios de Infinity
+set -e
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+BASE_DIR="$(dirname "$SCRIPT_DIR")"
+
+CORE_SERVICES=(server api studio taller media memory ui)
+
+check_health() {
+  local svc=$1
+  local url
+  case "$svc" in
+    server) url="http://127.0.0.1:4444/health" ;;
+    api)    url="http://127.0.0.1:4446/health" ;;
+    studio) url="http://127.0.0.1:4443/health" ;;
+    taller) url="http://127.0.0.1:4442/health" ;;
+    media)  url="http://127.0.0.1:4447/health" ;;
+    memory) url="http://127.0.0.1:4448/health" ;;
+    ui)     url="http://127.0.0.1:4445/health" ;;
+    *)      echo "Unknown service $svc"; return 1 ;;
+  esac
+  curl -sf --max-time 2 "$url" >/dev/null
+}
+
+start_service() {
+  local svc=$1
+  echo "[auto] Starting $svc..."
+  "$SCRIPT_DIR/mcp_controller.sh" start "$svc"
+}
+
+if [[ -n "${1:-}" ]]; then
+  SERVICES=("$1")
+else
+  SERVICES=("${CORE_SERVICES[@]}")
+fi
+
+for svc in "${SERVICES[@]}"; do
+  if check_health "$svc"; then
+    echo "[auto] $svc already running"
+  else
+    start_service "$svc"
+    ok=0
+    # llama-server puede tardar unos segundos en cargar el modelo GGUF
+    max_wait=10
+    if [[ "$svc" == "server" ]]; then
+      max_wait=20
+    fi
+    for _ in $(seq 1 "$max_wait"); do
+      sleep 1
+      if check_health "$svc"; then
+        ok=1
+        break
+      fi
+    done
+    if [[ "$ok" -eq 1 ]]; then
+      echo "[auto] $svc started successfully"
+    else
+      echo "[auto] FAILED to start $svc (ver $BASE_DIR/logs/$svc.log)"
+    fi
+
+== README_ES.md ==
+# Infinity Orchestrador (Español)
+
+## Visión general
+Infinity es el orquestador para la suite KDF AI. Integra:
+- **Servidor llama‑cpp** (puerto 4444) – sirve un modelo GGUF desde la carpeta `models/Modelos_GGUF`.
+- **Servicio FastAPI de inferencia** (puerto 8080) con los endpoints `/chat`, `/embed` y `/rag/query`.
+- **Studio** (puerto 4443) – herramientas para crear aplicaciones Android (Kotlin, Java, CLI de Antigravity, Gemini, Copilot, Claude‑code, etc.).
+- **Media** (puerto 4447) – generación y edición de imágenes y videos mediante modelos de difusión.
+- **MCP controller** (`mcp_controller.sh`) para iniciar/detener cada componente.
+- **Modo de operación** (`mode_switch.sh`) que permite los estados `offline` y `online`.
+- **Backup** (`backup.sh`) que guarda copia incremental de todo el proyecto.
+
+## Prerrequisitos
+- Entorno Termux (Android) con `bash`, `python‑3.12+`.
+- Instalar dependencias Python:
+  ```bash
+  pip install -r requirements.txt
+  ```
+- Colocar los modelos GGUF en `models/Modelos_GGUF/` (ejemplo: `Llama-3.2-1B-Instruct-Q4_K_M.gguf`).
+
+## Variables de entorno
+- `LLAMA_MODEL` – ruta al modelo GGUF que se cargará. Si no se define, se utiliza el primer modelo encontrado en la carpeta de modelos.
+- `KDF_AI_MODE` – `offline` o `online` (por defecto `offline`). Afecta a qué herramientas remotas están habilitadas.
+
+## Uso rápido
+```bash
+# Dar permisos de ejecución (una sola vez)
+chmod +x Infinity/*.sh
+
+# Encender todos los servicios
+./Infinity/encender.sh          # o simplemente: ./encender.sh
+
+# Encender un servicio concreto, por ejemplo sólo Media
+./Infinity/encender.sh media
+```
+
+### Cambiar modo
+```bash
+./Infinity/mode_switch.sh offline   # modo offline
+./Infinity/mode_switch.sh online    # modo online
+```
+
+### Realizar backup
+```bash
+./Infinity/backup.sh
+```
+
+## Detalle de los servicios
+| Servicio | Puerto | Script de arranque | Descripción |
+|----------|--------|--------------------|-------------|
+| **Chatbot (llama‑cpp)** | 4444 | `run_server.sh` | Servidor de modelo GGUF que expone la API de chat y embeddings. |
+| **FastAPI inference** | 8080 | `mcp/mcp_controller.sh start api` | Endpoints `/chat`, `/embed`, `/rag/query`. |
+| **Studio** | 4443 | `run_studio.sh` | Herramientas para generar aplicaciones Android, Kotlin/Java y CLIs. |
+| **Media** | 4447 | `run_media.sh` | Generación y edición de imágenes y videos ( aún como placeholder ). |
+
+## Observabilidad y salud
+Cada API expone `/health` que devuelve JSON con el estado y el modo actual (`offline`/`online`).
+
+## Actualizar modelos
+Coloque nuevos archivos GGUF en `models/Modelos_GGUF/`. En el próximo arranque del servidor, si `LLAMA_MODEL` no está definido, se seleccionará automáticamente el primer modelo encontrado.
+
+== design_overview.md ==
+# Infinity Orchestrator – Full Design Overview
+
+## High‑level Architecture
+```
+Infinity/                     # Root orchestrator (cerebro)
+├─ libs/                     # Core Python library (model loading, inference, embeddings)
+│   └─ __init__.py
+│   └─ model.py              # llama‑cpp wrapper, selects $LLAMA_MODEL from models/
+│   └─ embed.py
+│   └─ rag.py                # thin RAG wrapper that uses the vector store
+│   └─ utils.py
+├─ vector_store/              # Simple FAISS‑based store (can be swapped for Milvus, Qdrant…)
+│   └─ __init__.py
+│   └─ store.py
+├─ observability/            # Logging & health‑check utilities
+│   └─ __init__.py
+│   └─ log.py
+│   └─ health.py
+├─ memory/                    # SQLite memoisation of recent chats / context
+│   └─ __init__.py
+│   └─ memory.py
+├─ automation/               # Tiny cron‑like scheduler (uses Termux `schedule` tool)
+│   └─ __init__.py
+│   └─ scheduler.py
+├─ media/                    # **Image & Video server** (ffmpeg + AI tools)
+│   ├─ __init__.py
+│   ├─ server.py            # FastAPI app exposing /generate‑image, /edit‑image, /generate‑video, /edit‑video
+│   └─ tools/               # wrappers around ffmpeg, img2img, video‑2‑video models
+├─ studio/                   # **Android‑App studio**
+│   ├─ __init__.py
+│   ├─ tools/               # kotlin, java, antigravity‑cli, gemini‑cli, copilot‑cli, claude‑code, etc.
+│   └─ server.py            # FastAPI exposing /create‑android‑app, /build‑apk, /run‑cli
+├─ taller/                   # **Repair & flashing toolbox**
+│   ├─ __init__.py
+├─ chatbot/                  # Existing chatbot (llama‑cpp) – unchanged
+│   ├─ api/app.py           # /chat, /embed, /rag/query (already present)
+│   └─ agents/*.py
+├─ mcp/                      # Multi‑Component‑Processor controller
+│   └─ mcp_controller.sh    # start/stop any component (server, api, studio, taller, media)
+├─ run_server.sh             # launches llama‑cpp on $LLAMA_MODEL (port 4444)
+├─ run_studio.sh             # launches Studio FastAPI (port 4443)
+├─ run_taller.sh             # launches Taller FastAPI (port 4442)
+├─ run_media.sh              # launches Media server (port 4447 – you can change)
+├─ mode_switch.sh            # toggles KDF_AI_MODE=offline|online (affects which tools are enabled)
+├─ backup.sh                 # timestamped incremental backup of the whole Infinity tree
+├─ requirements.txt          # python deps (fastapi, uvicorn, llama‑cpp‑python, faiss‑cpu, ffmpeg‑python, etc.)
+└─ README.md                # usage instructions (already created)
+```
+
+- **Port mapping**
+  - Chatbot (llama‑cpp) – **4444**
+  - Studio – **4443**
+  - Taller – **4442**
+  - Media (image/video) – **4447** (you can expose it on any port you prefer)
+- **Environment variables**
+  - `LLAMA_MODEL` – path to the GGUF model; defaults to the first file in `models/Modelos_GGUF/`
+  - `KDF_AI_MODE` – `offline` (local only) or `online` (allows remote API calls, firmware downloads, etc.)
+- **MCP controller** can start/stop each component independently:
+  ```bash
+  ./mcp/mcp_controller.sh start api      # FastAPI chatbot
