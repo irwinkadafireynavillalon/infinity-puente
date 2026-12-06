@@ -177,8 +177,12 @@ def do_exec(payload: dict[str, Any]) -> dict[str, Any]:
     if not isinstance(timeout, int) or timeout < 1:
         timeout = 120
     timeout = min(timeout, MAX_COMMAND_SECONDS)
-    completed = subprocess.run(["bash", "-lc", command], cwd=str(cwd), capture_output=True,
-        text=True, timeout=timeout, env={**os.environ, "MEWTWO_BRIDGE": "1", "HOME": str(HOME)}, check=False)
+    secret_markers = ("SECRET", "TOKEN", "PASSWORD", "PASSWD", "API_KEY", "ACCESS_KEY", "PRIVATE_KEY", "SUPABASE", "SSH_AUTH")
+    safe_env = {k: v for k, v in os.environ.items()
+                if not any(marker in k.upper() for marker in secret_markers)}
+    safe_env.update({"MEWTWO_BRIDGE": "1", "HOME": str(HOME)})
+    completed = subprocess.run(["bash", "-c", command], cwd=str(cwd), capture_output=True,
+        text=True, timeout=timeout, env=safe_env, check=False)
     return {"returncode": completed.returncode, "stdout": trim_output(completed.stdout),
             "stderr": trim_output(completed.stderr), "cwd": str(cwd)}
 
