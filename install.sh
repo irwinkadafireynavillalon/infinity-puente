@@ -6,9 +6,9 @@ PROJECT_URL="https://ziirzktpjsecgellbevn.supabase.co"
 PUBLISHABLE_KEY="sb_publishable_-icaBjNqP0yUS2pKz8sFbg_02BApqwf"
 DEVICE_ID="429bb2db-f5ed-420c-9588-a64f266791dd"
 AGENT_COMMIT="c79c8c1d54de5e319d43d2337be2624693cccf07"
-AGENT_URL="https://raw.githubusercontent.com/irwinkadafireynavillalon/infinity-puente/\${AGENT_COMMIT}/agent.py"
+AGENT_URL="https://raw.githubusercontent.com/irwinkadafireynavillalon/infinity-puente/${AGENT_COMMIT}/agent.py"
 
-PREFIX="\${PREFIX:-/data/data/com.termux/files/usr}"
+PREFIX="${PREFIX:-/data/data/com.termux/files/usr}"
 CONFIG_DIR="$HOME/.config/mewtwo"
 LIB_DIR="$HOME/.local/lib/mewtwo"
 STATE_DIR="$HOME/.local/state/mewtwo"
@@ -45,7 +45,7 @@ else
   printf '\nSe necesita el token privado de activación de este Motorola.\n'
   IFS= read -r -s -p "Pega el token de activación y presiona Enter: " DEVICE_TOKEN </dev/tty
   printf '\n'
-  [[ "\${#DEVICE_TOKEN}" -eq 64 ]] || fail "Token inválido; debe tener 64 caracteres."
+  [[ "${#DEVICE_TOKEN}" -eq 64 ]] || fail "Token inválido; debe tener 64 caracteres."
   [[ "$DEVICE_TOKEN" != *[!0-9a-fA-F]* ]] || fail "Token inválido; formato hexadecimal incorrecto."
   export MEWTWO_DEVICE_TOKEN="$DEVICE_TOKEN"
   export MEWTWO_DEVICE_ID="$DEVICE_ID"
